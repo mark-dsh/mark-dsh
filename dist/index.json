@@ -20,7 +20,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/mark-dsh/mark-dsh.git",
-            "commit": "76de3103e6ccf0a441d287190a487e7d7d51b27b",
+            "commit": "fc3b376276f71a1b4f239a84e1c7136bae25f466",
             "path": "packages/mark-bot"
           },
           "engines": {
@@ -46,7 +46,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/mark-dsh/mark-dsh.git",
-            "commit": "76de3103e6ccf0a441d287190a487e7d7d51b27b",
+            "commit": "fc3b376276f71a1b4f239a84e1c7136bae25f466",
             "path": "packages/mark-market"
           },
           "engines": {
@@ -72,7 +72,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/mark-dsh/mark-dsh.git",
-            "commit": "76de3103e6ccf0a441d287190a487e7d7d51b27b",
+            "commit": "fc3b376276f71a1b4f239a84e1c7136bae25f466",
             "path": "packages/mark-skills"
           },
           "engines": {
