@@ -1,11 +1,11 @@
 # Mounts the Bot team host plugin; the browser half is discovered through the
 # package's dsh.client manifest and ./client export.
 - insert:
-    - id: bot
+    - id: mark-bot
       name: "@mark/bot"
     # Web search with the current conversation route's own key, else a keyless
     # results-page fallback (see README "Web search").
-    - id: web-search-auto
+    - id: mark-web-search-auto
       name: "@mark/bot/web-search"
 
 # A config override replaces the whole entry config, so fetchProvider is

@@ -107,11 +107,23 @@ https://mark-dsh.github.io/mark-dsh/dist/index.json
 **索引地址打不开**
 先用浏览器直接打开那行地址，应该返回一段 JSON。打不开是网络问题，不是装错。
 
-**装的时候卡住、超时**
-安装要从 GitHub 拉代码，国内直连可能很慢。挂代理，或者稍后重试。
+**装的时候卡住、超时、报 `Connection was reset`**
+安装要从 GitHub 拉代码，**必须能连通 GitHub**。国内直连经常断。有代理就挂代理；没有的话装之前执行这条走国内加速镜像：
+
+```bash
+git config --global url."https://ghfast.top/https://github.com/".insteadOf "https://github.com/"
+```
+
+装完可撤销：
+
+```bash
+git config --global --unset url."https://ghfast.top/https://github.com/".insteadOf
+```
+
+加速站是第三方服务，可用性不由我们保证。
 
 **和官方 DS-Bot 会冲突吗**
-不会。包名不同（`@mark/*` 对 `ds-bot`），数据目录也不同，可以同时装。
+能同时装。挂载行 id 已分开，数据目录也不同（`mark` 对 `bot`）。唯一要留意的是：网页搜索共用一行配置，两个都装时后装的会盖掉搜索设置。
 
 **能商用吗**
 可以。代码是 Apache-2.0，见 `LICENSE` 与 `NOTICE`。
