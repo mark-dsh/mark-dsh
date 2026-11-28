@@ -16,11 +16,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795856999,
+          "publishTimestamp": 1795857152,
           "source": {
             "type": "git",
             "url": "https://github.com/mark-dsh/mark-dsh.git",
-            "commit": "8c056390f94c7a615c5a74f06a59e1c3dc3ca654",
+            "commit": "d60855e11ee957c978e02e8124cc7b31ee9163b9",
             "path": "packages/mark-bot"
           },
           "engines": {
@@ -42,11 +42,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795856999,
+          "publishTimestamp": 1795857152,
           "source": {
             "type": "git",
             "url": "https://github.com/mark-dsh/mark-dsh.git",
-            "commit": "8c056390f94c7a615c5a74f06a59e1c3dc3ca654",
+            "commit": "d60855e11ee957c978e02e8124cc7b31ee9163b9",
             "path": "packages/mark-market"
           },
           "engines": {
@@ -68,11 +68,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795856999,
+          "publishTimestamp": 1795857152,
           "source": {
             "type": "git",
             "url": "https://github.com/mark-dsh/mark-dsh.git",
-            "commit": "8c056390f94c7a615c5a74f06a59e1c3dc3ca654",
+            "commit": "d60855e11ee957c978e02e8124cc7b31ee9163b9",
             "path": "packages/mark-skills"
           },
           "engines": {
