@@ -8,6 +8,16 @@ dist/*
 # 发布仓库只放我们自己的产物，避免把别人的仓库内容重新分发一遍。
 baseline/
 
+# 工程内部文件：不进公开仓库。
+# 公开仓库 = 用户看得到的地方，只该有 README、packages/、dist/index.json。
+# 施工说明、生成器、安装手册、待办、设计决定都留在本地。
+ENGINEERING.md
+INSTALL.md
+MIGRATION.md
+templates/
+scripts/
+config.json
+
 # 本地环境
 .env
 .env.*

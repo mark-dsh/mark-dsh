@@ -1,5 +1,5 @@
 // Generated from src/client by `npm run build` (scripts/build-client.mjs). Do not edit by hand.
-// Local 马克 Bot candidate, 2026-11-15; based on TODO-OWNER 马克 Bot 0.3.6 under Apache-2.0. See NOTICE.
+// Local 马克 Bot candidate, 2026-11-15; based on mark-dsh 马克 Bot 0.3.6 under Apache-2.0. See NOTICE.
 window.__ModuleLoader__.load({
   id: 'mark-bot',
   factory: (require) => {
@@ -32885,7 +32885,7 @@ function QrCode({ text }) {
 function minutesLeft(until) {
   return Math.max(0, Math.ceil((until - Date.now()) / 6e4));
 }
-var APP_DOWNLOAD = "https://github.com/TODO-OWNER/TODO-REPO/releases/latest";
+var APP_DOWNLOAD = "https://github.com/mark-dsh/mark-dsh/releases/latest";
 function PhonePage({ roster, actions, Section: Section2, Row: Row4 }) {
   const phone = roster.phone ?? OFF;
   const [server, setServer] = (0, import_react41.useState)(phone.server);
@@ -33921,7 +33921,7 @@ function AboutPage({ useUpdate, actions, run: run2, Section: Section2, Row: Row4
         update.current ? (0, import_react45.createElement)("span", { className: "bt-about-version" }, t("Version {version}", { version: update.current })) : null
       )
     ),
-    (0, import_react45.createElement)("p", { key: "source", className: "bt-muted" }, "Based on TODO-OWNER 马克 Bot · Apache-2.0"),
+    (0, import_react45.createElement)("p", { key: "source", className: "bt-muted" }, "Based on mark-dsh 马克 Bot · Apache-2.0"),
     (0, import_react45.createElement)(
       Section2,
       { key: "updates", title: t("Updates") },

@@ -6,7 +6,7 @@
       name: "@deepseek-ai/dsh-plugin-market"
       config:
         indexes:
-          - https://todo-git-host.example.com:8443/plugins/index.json
+          - https://mark-dsh.github.io/mark-dsh/dist/index.json
         fetchTimeoutMs: 15000
         maxBytes: 134217728
         cacheTtlMs: 600000
