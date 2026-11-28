@@ -20,7 +20,7 @@
           "source": {
             "type": "git",
             "url": "https://ghfast.top/github.com/mark-dsh/mark-dsh.git",
-            "commit": "9646fd09afa8136bbc57fe0a679457c8b2d369ba",
+            "commit": "06e968f4874661e15c4a37afe2ca4a9fbe80425a",
             "path": "packages/mark-bot"
           },
           "engines": {
@@ -46,7 +46,7 @@
           "source": {
             "type": "git",
             "url": "https://ghfast.top/github.com/mark-dsh/mark-dsh.git",
-            "commit": "9646fd09afa8136bbc57fe0a679457c8b2d369ba",
+            "commit": "06e968f4874661e15c4a37afe2ca4a9fbe80425a",
             "path": "packages/mark-market"
           },
           "engines": {
@@ -72,7 +72,7 @@
           "source": {
             "type": "git",
             "url": "https://ghfast.top/github.com/mark-dsh/mark-dsh.git",
-            "commit": "9646fd09afa8136bbc57fe0a679457c8b2d369ba",
+            "commit": "06e968f4874661e15c4a37afe2ca4a9fbe80425a",
             "path": "packages/mark-skills"
           },
           "engines": {
