@@ -1,6 +1,6 @@
 // Generated from src/client by `npm run build` (scripts/build-client.mjs). Do not edit by hand.
 // 界面源码按模块边界拆分；顺序见 _order.json，改完跑 npm run build 重建 client.js。
-// 本套件基于上游 马克 Bot 工程改写，原始归属与修改声明见 NOTICE（Apache-2.0）。
+// 本套件基于上游 DS-Bot 工程改写，原始归属与修改声明见 NOTICE（Apache-2.0）。
 window.__ModuleLoader__.load({
   id: '@mark/bot',
   factory: (require) => {
@@ -33922,7 +33922,7 @@ function AboutPage({ useUpdate, actions, run: run2, Section: Section2, Row: Row4
         update.current ? (0, import_react45.createElement)("span", { className: "bt-about-version" }, t("Version {version}", { version: update.current })) : null
       )
     ),
-    (0, import_react45.createElement)("p", { key: "source", className: "bt-muted" }, "Based on mark-dsh 马克 Bot · Apache-2.0"),
+    (0, import_react45.createElement)("p", { key: "source", className: "bt-muted" }, "Based on Fei2411 DS-Bot · Apache-2.0"),
     (0, import_react45.createElement)(
       Section2,
       { key: "updates", title: t("Updates") },

@@ -93,7 +93,7 @@ function AboutPage({ useUpdate, actions, run: run2, Section: Section2, Row: Row4
         update.current ? (0, import_react45.createElement)("span", { className: "bt-about-version" }, t("Version {version}", { version: update.current })) : null
       )
     ),
-    (0, import_react45.createElement)("p", { key: "source", className: "bt-muted" }, "Based on mark-dsh 马克 Bot · Apache-2.0"),
+    (0, import_react45.createElement)("p", { key: "source", className: "bt-muted" }, "Based on Fei2411 DS-Bot · Apache-2.0"),
     (0, import_react45.createElement)(
       Section2,
       { key: "updates", title: t("Updates") },
