@@ -9,7 +9,7 @@
 
   "repo": {
     "provider": "github",
-    "owner": "TODO",
+    "owner": "mark-dsh",
     "name": "mark-dsh",
     "branch": "main",
     "layout": "monorepo"
