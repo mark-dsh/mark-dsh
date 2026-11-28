@@ -6,17 +6,21 @@ dist/*
 
 # 上游基线源码：不发布。它是 Apache-2.0 的第三方代码，
 # 发布仓库只放我们自己的产物，避免把别人的仓库内容重新分发一遍。
-baseline/
+/baseline/
 
 # 工程内部文件：不进公开仓库。
 # 公开仓库 = 用户看得到的地方，只该有 README、packages/、dist/index.json。
 # 施工说明、生成器、安装手册、待办、设计决定都留在本地。
-ENGINEERING.md
-INSTALL.md
-MIGRATION.md
-templates/
-scripts/
-config.json
+#
+# 全部用 / 锚到根目录：包内也有 scripts/（packages/mark-bot/scripts/build-client.mjs），
+# 写成 `scripts/` 会把它一起忽略掉 —— 索引里指着的那个提交就会却少构建脚本，
+# 装完 `npm run build` 直接 MODULE_NOT_FOUND。这个坑踩过一次，别再踩。
+/ENGINEERING.md
+/INSTALL.md
+/MIGRATION.md
+/templates/
+/scripts/
+/config.json
 
 # 本地环境
 .env
