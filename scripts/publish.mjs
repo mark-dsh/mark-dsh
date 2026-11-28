@@ -70,9 +70,14 @@ const die = (msg, hint) => {
 }
 
 // ---------------------------------------------------------------- git helpers
+// 代理是可选的网络补丁，不进仓库配置：设了环境变量才走，换网络不需要改任何文件。
+// 直连被 TLS 中断时（schannel: server closed abruptly / CONNECT 502），用它绕过去。
+const GIT_PROXY = process.env.GIT_PROXY ?? ''
+
 function git(args, opts = {}) {
+  const full = GIT_PROXY ? ['-c', `http.proxy=${GIT_PROXY}`, ...args] : args
   try {
-    return execFileSync('git', args, {
+    return execFileSync('git', full, {
       cwd: ROOT,
       encoding: 'utf8',
       stdio: opts.quiet ? ['ignore', 'pipe', 'pipe'] : 'pipe',
