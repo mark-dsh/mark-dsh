@@ -29,6 +29,8 @@
 https://mark-dsh.github.io/mark-dsh/dist/index.json
 ```
 
+这一行打不开、或者装到一半卡住，看下面「索引地址打不开，或者装的时候一直连不上」那一节，那里有能用的替代地址。
+
 **第二步，装两个包**
 
 在列表里依次装 **马克集市** → **马克 Bot** → 马克技能包（可选）。
@@ -104,23 +106,52 @@ https://mark-dsh.github.io/mark-dsh/dist/index.json
 **装完侧栏没有「马克」**
 一定完全退出重开。还不行就看 DSH 数据目录下最近修改的日志。
 
-**索引地址打不开**
-先用浏览器直接打开那行地址，应该返回一段 JSON。打不开是网络问题，不是装错。
+**索引地址打不开，或者装的时候一直连不上**
 
-**装的时候卡住、超时、报 `Connection was reset`**
-安装要从 GitHub 拉代码，**必须能连通 GitHub**。国内直连经常断。有代理就挂代理；没有的话装之前执行这条走国内加速镜像：
+DSH 装插件要从 GitHub 取代码，国内网络经常连不上。先分清卡在哪一步，两种情况的解法不一样。
+
+**第一种：连索引都打不开（浏览器打开那行地址，一片空白或转圈）**
+
+换一个索引地址，在这两个里试，哪个浏览器能打开一段 JSON 就用哪个：
+
+```
+https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.json
+https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn.json
+```
+
+**第二种：索引能打开，但装到一半卡住、超时、报 `Connection was reset`**
+
+说明索引读到了，但从 GitHub 下载代码失败。这时候要用**加速版索引**，它和上面那个只差一个地方：代码不从 GitHub 直接拿，走国内加速站。装出来是同一个版本、同一份代码，功能没有任何区别。
+
+```
+https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn.json
+```
+
+还是不通就换第二个加速站，跑的是同一套东西：
+
+```
+https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn2.json
+```
+
+**判断有没有生效**：把地址粘进浏览器，能看到一段以 `{` 开头的文字就说明这个地址通。看不到就换下一个。
+
+如果 `cdn.jsdelivr.net` 这个域名本身打不开，把域名换成 `fastly.jsdelivr.net`，后面的路径一个字都不用改，它是同一份文件的另一个入口。
+
+**四个地址都不通**
+
+说明这台机器连 jsDelivr 和加速站都过不去，多半是公司内网或校园网的防火墙。这种环境不建议硬装，先找一个能上网的网络装完，再回来用（装好的东西是本地文件，之后断网也能跑）。
 
 ```bash
-git config --global url."https://ghfast.top/https://github.com/".insteadOf "https://github.com/"
+git config --global url."https://ghfast.top/github.com/".insteadOf "https://github.com/"
 ```
 
 装完可撤销：
 
 ```bash
-git config --global --unset url."https://ghfast.top/https://github.com/".insteadOf
+git config --global --unset url."https://ghfast.top/github.com/".insteadOf
 ```
 
-加速站是第三方服务，可用性不由我们保证。
+加速站是第三方服务，可用性不由我们保证。它的作用只有一个：让你现在能装上去。
 
 **和官方 DS-Bot 能同时装吗**
 能装，但**不是零影响**，装之前先看这一段。

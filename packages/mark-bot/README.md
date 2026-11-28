@@ -88,23 +88,37 @@ DSH 数据目录下单独的 `mark` 文件夹，和 DSH 本体、和别的插件
 没配模型。设置 → 模型，填接口地址、模型名和密钥。
 
 **装的时候卡在下载、报 `Connection was reset`**
-安装要从 GitHub 拉代码，国内直连经常断。两个办法：
+安装要从 GitHub 取代码，国内直连经常断。按顺序试，前三步都不用敲命令：
 
-一、有代理就挂代理（最稳，一次配好长期有效）。
+一、有代理就挂代理（最省事，一次配好长期有效）。
 
-二、用国内加速镜像，在装之前执行：
+二、改用**加速版插件源**。在 DSH 里把这个地址加进去，再重新装这三个包：
 
-```bash
-git config --global url."https://ghfast.top/https://github.com/".insteadOf "https://github.com/"
+```
+https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn.json
 ```
 
-装完之后可以撤掉：
+装出来是同一版本、同一份代码，只是代码不从 GitHub 直接拿，走国内加速站。这个地址不通就换备份：
 
-```bash
-git config --global --unset url."https://ghfast.top/https://github.com/".insteadOf
+```
+https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn2.json
 ```
 
-加速站是第三方服务，可用性不由我们保证。两条都不通，就是当前网络确实到不了 GitHub。
+三、上面两个域名都打不开，把 `cdn.jsdelivr.net` 换成 `fastly.jsdelivr.net`，路径不变。
+
+四、还是不通，才动 git 的配置（会改全局设置，装完记得撤）：
+
+```bash
+git config --global url."https://ghfast.top/github.com/".insteadOf "https://github.com/"
+```
+
+装完之后撤掉：
+
+```bash
+git config --global --unset url."https://ghfast.top/github.com/".insteadOf
+```
+
+加速站是第三方服务，可用性不由我们保证。四条都不通，说明这台机器的网络确实到不了 GitHub，换一个网络装完再回来用。
 
 
 ---
