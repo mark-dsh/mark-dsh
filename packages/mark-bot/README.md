@@ -109,6 +109,21 @@ git config --global --unset url."https://ghfast.top/https://github.com/".instead
 
 ---
 
+## 想改界面
+
+界面源码在包内 `src/client/`，按模块切好（`sidebar.js`、`settings.js`、`composer.js` 这类名字就是侧栏、设置页、输入框）。
+改完在包目录跑一条命令重建：
+
+```bash
+npm run build
+```
+
+`npm test` 会顺带检查 `client.js` 与 `src/client/` 是否还对得上——对不上就说明改了源码没重建。
+
+源码是按模块切开的片段，互相共享一个作用域（没有 import 语句），所以能改、能加法，不用重新搭工程。
+
+---
+
 ## 许可
 
 Apache License 2.0，见包内 `LICENSE` 与 `NOTICE`。

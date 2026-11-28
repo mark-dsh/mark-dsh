@@ -24,3 +24,9 @@ test('挂载行 id 是自己的，不会顶掉官方插件的行', () => {
   assert.doesNotMatch(patch, /^\s*- id: bot\s*$/m)
   assert.doesNotMatch(patch, /^\s*- id: web-search-auto\s*$/m)
 })
+
+test('client.js 能由 src/client 完整重建', () => {
+  const order = JSON.parse(readFileSync(join(ROOT, 'src', 'client', '_order.json'), 'utf8'))
+  const built = order.map((name) => readFileSync(join(ROOT, 'src', 'client', name), 'utf8')).join('')
+  assert.equal(built, readFileSync(join(ROOT, 'client.js'), 'utf8'))
+})

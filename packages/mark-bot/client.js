@@ -1,5 +1,6 @@
 // Generated from src/client by `npm run build` (scripts/build-client.mjs). Do not edit by hand.
-// Local 马克 Bot candidate, 2026-11-15; based on mark-dsh 马克 Bot 0.3.6 under Apache-2.0. See NOTICE.
+// 界面源码按模块边界拆分；顺序见 _order.json，改完跑 npm run build 重建 client.js。
+// 本套件基于上游 马克 Bot 工程改写，原始归属与修改声明见 NOTICE（Apache-2.0）。
 window.__ModuleLoader__.load({
   id: 'mark-bot',
   factory: (require) => {

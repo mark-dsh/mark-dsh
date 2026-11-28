@@ -44,9 +44,12 @@
     "locale/*.json",
     "locale/web-search/*.json",
     "NOTICE",
-    "seed/"
+    "seed/",
+    "src/client/",
+    "scripts/build-client.mjs"
   ],
   "scripts": {
+    "build": "node scripts/build-client.mjs",
     "test": "node --test test/smoke.test.js"
   },
   "peerDependencies": {
