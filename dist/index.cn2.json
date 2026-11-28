@@ -20,7 +20,7 @@
           "source": {
             "type": "git",
             "url": "https://gh-proxy.com/github.com/mark-dsh/mark-dsh.git",
-            "commit": "2ca436102da05ff6e297ad75c91a143b96277afc",
+            "commit": "aeee6a51ecdf15f332f8dcc5739067729592cb37",
             "path": "packages/mark-bot"
           },
           "engines": {
@@ -46,7 +46,7 @@
           "source": {
             "type": "git",
             "url": "https://gh-proxy.com/github.com/mark-dsh/mark-dsh.git",
-            "commit": "2ca436102da05ff6e297ad75c91a143b96277afc",
+            "commit": "aeee6a51ecdf15f332f8dcc5739067729592cb37",
             "path": "packages/mark-market"
           },
           "engines": {
@@ -72,7 +72,7 @@
           "source": {
             "type": "git",
             "url": "https://gh-proxy.com/github.com/mark-dsh/mark-dsh.git",
-            "commit": "2ca436102da05ff6e297ad75c91a143b96277afc",
+            "commit": "aeee6a51ecdf15f332f8dcc5739067729592cb37",
             "path": "packages/mark-skills"
           },
           "engines": {
