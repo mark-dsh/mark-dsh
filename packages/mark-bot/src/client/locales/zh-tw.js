@@ -69,7 +69,7 @@ function toTraditional(text) {
   }
   let res = "";
   for (const ch of out) res += CHAR_MAP.get(ch) ?? ch;
-  return res.replaceAll("魚魚 Bot", "马克 Bot");
+  return res.replaceAll("魚魚 Bot", "全能 Bot");
 }
 function convertDict(dict) {
   const out = {};

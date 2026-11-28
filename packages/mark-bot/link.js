@@ -7330,7 +7330,7 @@ function createNoisePrologue(connectionId, hostDeviceId, clientDeviceId) {
     if (value.length === 0 || value.includes("\0")) throw new TypeError(`${name} is not safe for a Noise prologue`);
   }
   return new TextEncoder().encode(
-    `MARK-BOT-LINK\0v=1\0connection=${connectionId}\0host=${hostDeviceId}\0client=${clientDeviceId}`
+    `全能-BOT-LINK\0v=1\0connection=${connectionId}\0host=${hostDeviceId}\0client=${clientDeviceId}`
   );
 }
 function requireKey(value, label) {
@@ -7386,7 +7386,7 @@ function pairingUri(offer) {
 function parsePairingUri(uri) {
   const url = new URL(uri);
   if (url.protocol !== PAIRING_SCHEME || url.host !== "pair" || url.searchParams.get("v") !== "1") {
-    throw new Error("This is not a 马克 Bot pairing code.");
+    throw new Error("This is not a 全能 Bot pairing code.");
   }
   const field = (name) => {
     const value = url.searchParams.get(name);

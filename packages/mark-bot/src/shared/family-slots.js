@@ -17,7 +17,7 @@ export const ROLE_SLOTS = [
   [/主管|协调|chief|supervisor|lead/i, 'supervisor'],
   [/审计|复核|审核|review/i, 'reviewer'],  // 2026-11-18 补「审核」
   [/研究|调研|research/i, 'research'],
-  [/开发|工程|执行|编码|coder|engineer/i, 'coder'],  // 2026-11-18 22:5x 补 '编码'（马克批准）
+  [/开发|工程|执行|编码|coder|engineer/i, 'coder'],  // 2026-11-18 22:5x 补 '编码'（全能批准）
   [/数据|data/i, 'data'],
   [/设计|design/i, 'design'],
   [/渠道|联络|channel|liaison/i, 'channel'],

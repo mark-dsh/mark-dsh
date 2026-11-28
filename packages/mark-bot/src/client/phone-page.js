@@ -5,7 +5,7 @@ var QUIET = 4;
 function statusText3(phone) {
   if (phone.error) return phone.error;
   if (!phone.on) return t("Off. Phones cannot reach this computer.");
-  if (phone.status === "online") return t("On. Paired phones can use Mark Bot here.");
+  if (phone.status === "online") return t("On. Paired phones can use 全能 Bot here.");
   if (phone.status === "offline") return t("Cannot reach the Server. Trying again…");
   return t("Connecting…");
 }
@@ -92,7 +92,7 @@ function PhonePage({ roster, actions, Section: Section2, Row: Row4 }) {
       (0, import_react41.createElement)(
         "div",
         { className: "bt-phone-pair-copy" },
-        (0, import_react41.createElement)("span", null, t("Scan this code with the 马克 Bot app on your phone.")),
+        (0, import_react41.createElement)("span", null, t("Scan this code with the 全能 Bot app on your phone.")),
         (0, import_react41.createElement)("span", { className: "bt-set-hint" }, t("The code works once. It stops working in {count} min.", { count: minutesLeft(phone.pairing.expiresAt) })),
         (0, import_react41.createElement)("div", null, (0, import_react41.createElement)("button", { type: "button", className: "bt-soft bt-soft-sm", disabled: busy, onClick: () => void run2(actions.phonePairCancel()) }, t("Cancel")))
       )

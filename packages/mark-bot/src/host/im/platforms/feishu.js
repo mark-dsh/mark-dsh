@@ -283,7 +283,7 @@ export default {
       let pingEvery = 90_000
       try {
         const answer = await postAppCredentials(env, `${apiBase(env, fields)}/callback/ws/endpoint`,
-          { AppID: appId, AppSecret: appSecret }, { locale: 'zh', 'user-agent': '马克 Bot' })
+          { AppID: appId, AppSecret: appSecret }, { locale: 'zh', 'user-agent': '全能 Bot' })
         const body = await answer.json().catch(() => ({}))
         url = body.data?.URL
         if (!answer.ok || url === undefined || (body.code !== undefined && body.code !== 0)) {

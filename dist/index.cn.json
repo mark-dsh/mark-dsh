@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "title": "马克集市（国内加速）",
-  "description": "马克 Bot 团队、技能包与插件的自有点分发源。",
+  "title": "全能集市（国内加速）",
+  "description": "全能 Bot 团队、技能包与插件的自有点分发源。",
   "plugins": [
     {
       "name": "@mark/bot",
-      "title": "马克 Bot",
-      "description": "马克 Bot：长在 DeepSeek Harness 上的 Bot 团队，主 Bot、Bot 互发消息、群聊派活，支持飞书/企微/钉钉/QQ/Discord/Slack/Telegram 与微信客服。",
-      "author": "马克",
+      "title": "全能 Bot",
+      "description": "全能 Bot：长在 DeepSeek Harness 上的 Bot 团队，主 Bot、Bot 互发消息、群聊派活，支持飞书/企微/钉钉/QQ/Discord/Slack/Telegram 与微信客服。",
+      "author": "全能",
       "homepage": "https://github.com/mark-dsh/mark-dsh",
       "repository": {
         "url": "https://github.com/mark-dsh/mark-dsh",
@@ -15,12 +15,12 @@
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1795876900,
+          "version": "0.1.4",
+          "publishTimestamp": 1795877367,
           "source": {
             "type": "git",
             "url": "https://ghfast.top/github.com/mark-dsh/mark-dsh.git",
-            "commit": "828b115c4e1c64238c2219c03a7a401a7b64a131",
+            "commit": "76de3103e6ccf0a441d287190a487e7d7d51b27b",
             "path": "packages/mark-bot"
           },
           "engines": {
@@ -31,9 +31,9 @@
     },
     {
       "name": "@mark/market",
-      "title": "马克集市",
-      "description": "马克集市：自有的 DSH 插件市场入口，预置马克索引源，装完可在侧栏逛集市、一键装插件。",
-      "author": "马克",
+      "title": "全能集市",
+      "description": "全能集市：自有的 DSH 插件市场入口，预置全能索引源，装完可在侧栏逛集市、一键装插件。",
+      "author": "全能",
       "homepage": "https://github.com/mark-dsh/mark-dsh",
       "repository": {
         "url": "https://github.com/mark-dsh/mark-dsh",
@@ -41,12 +41,12 @@
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1795876900,
+          "version": "0.1.4",
+          "publishTimestamp": 1795877367,
           "source": {
             "type": "git",
             "url": "https://ghfast.top/github.com/mark-dsh/mark-dsh.git",
-            "commit": "828b115c4e1c64238c2219c03a7a401a7b64a131",
+            "commit": "76de3103e6ccf0a441d287190a487e7d7d51b27b",
             "path": "packages/mark-market"
           },
           "engines": {
@@ -57,9 +57,9 @@
     },
     {
       "name": "@mark/skills",
-      "title": "马克技能包",
-      "description": "马克技能包：可复用的工作方法技能，装完点「立即启用」，技能出现在技能列表。",
-      "author": "马克",
+      "title": "全能技能包",
+      "description": "全能技能包：可复用的工作方法技能，装完点「立即启用」，技能出现在技能列表。",
+      "author": "全能",
       "homepage": "https://github.com/mark-dsh/mark-dsh",
       "repository": {
         "url": "https://github.com/mark-dsh/mark-dsh",
@@ -67,12 +67,12 @@
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1795876900,
+          "version": "0.1.4",
+          "publishTimestamp": 1795877367,
           "source": {
             "type": "git",
             "url": "https://ghfast.top/github.com/mark-dsh/mark-dsh.git",
-            "commit": "828b115c4e1c64238c2219c03a7a401a7b64a131",
+            "commit": "76de3103e6ccf0a441d287190a487e7d7d51b27b",
             "path": "packages/mark-skills"
           },
           "engines": {

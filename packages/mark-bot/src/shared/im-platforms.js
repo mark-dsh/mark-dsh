@@ -1,5 +1,5 @@
-// The IM platforms 马克 Bot can connect to. The settings page draws the add form from
-// `fields`; `secret` fields are kept as 马克 Bot secrets and never leave the host.
+// The IM platforms 全能 Bot can connect to. The settings page draws the add form from
+// `fields`; `secret` fields are kept as 全能 Bot secrets and never leave the host.
 // `buttons`: the platform can show card buttons (others answer with numbers).
 // `groups`: the IM bot can be @-mentioned in platform group chats.
 // `login: 'qr'`: the connection starts by scanning a code instead of filling fields.

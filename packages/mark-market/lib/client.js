@@ -1,4 +1,4 @@
-// 马克市场（Mark Market）· 浏览器半 · 单文件经典脚本
+// 全能市场（全能 Market）· 浏览器半 · 单文件经典脚本
 //
 // 为什么不是 ESM：宿主把每个 client bundle 当**经典脚本**注入，协议是
 //   window.__ModuleLoader__.load({ id, factory: require => { …; return module.exports } })
@@ -11,7 +11,7 @@
 // 判据铁律（设计稿 §2.1）：**只看状态位，整串子串判断一律不用。**
 //   stateSlot = sub.split('｜')[0].trim()；desc = 第一个「｜」之后的全部
 //   描述正文里可能出现「已装」「最新」「有新版本」——那些是文案，不是状态。
-//   （上一版就是栽在这里：#15 马克插件市场 的描述正文里有「有新版本」，被误判成待更新。）
+//   （上一版就是栽在这里：#15 全能插件市场 的描述正文里有「有新版本」，被误判成待更新。）
 //
 // 数据与判定仍全部取自宿主，不复制任何判定：
 //   能不能升        BundleInfo.update?: 'registry' | 'git'      dsh-plugin-manager/src/types.ts:108-114
@@ -32,7 +32,7 @@ window.__ModuleLoader__.load({
 
     // ---------- 文案（状态位文案不在这里：它是判据的锚，见 SLOT） ----------
     const zh = {
-      title: '马克市场',
+      title: '全能市场',
       searchPlaceholder: '搜索名称或关键词（{n} 个）',
       chipAll: '全部 {n}',
       chipTodo: '待处理 {n}',
@@ -91,7 +91,7 @@ window.__ModuleLoader__.load({
       resultCount: '筛选结果 {n} 个',
     }
     const en = {
-      title: 'Mark Market',
+      title: '全能 Market',
       searchPlaceholder: 'Search name or keyword ({n})',
       chipAll: 'All {n}',
       chipTodo: 'To do {n}',
@@ -169,7 +169,7 @@ window.__ModuleLoader__.load({
     })
 
     // 官方白名单是数据，改名单不改规则（设计稿 §2.3）。
-    const OFFICIAL = new Set(['马克 Bot', '马克插件市场', '马克技能包'])
+    const OFFICIAL = new Set(['全能 Bot', '全能插件市场', '全能技能包'])
 
     const EMPTY = Object.freeze({ bundles: [], entries: [], elsewhere: [], loading: false, problems: [], indexFailed: false })
 
@@ -1121,7 +1121,7 @@ window.__ModuleLoader__.load({
     const inject = ['slots', 'locale', 'remote', 'remote.pluginMarket', 'remote.pluginManager']
 
     /**
-     * Contribute the Mark Market tab to the Plugins page.
+     * Contribute the 全能 Market tab to the Plugins page.
      * @param ctx - the browser plugin context.
      */
     const apply = (ctx) => {

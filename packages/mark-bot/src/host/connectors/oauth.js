@@ -76,7 +76,7 @@ export async function resolveClient(entry, discovery, redirectUri, fixedPort, st
   }
   if (typeof metadata?.registration_endpoint === 'string') {
     const clientMetadata = {
-      client_name: 'Mark Bot',
+      client_name: '全能 Bot',
       redirect_uris: [redirectUri],
       grant_types: ['authorization_code', 'refresh_token'],
       response_types: ['code'],

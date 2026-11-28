@@ -100,7 +100,7 @@ function stepsForTour(mode, { hasProviders = true } = {}) {
       hasProviders ? { page: "models", target: "tour-provider-list", title: "Models", cue: 'Click a provider to enter your API key, or click "Add a provider".', also: ["tour-provider-add"] } : { page: "models", target: "tour-provider-add", title: "Models", cue: 'Click "Add a provider" to connect your own endpoint.' },
       { page: "bots", target: "tour-new-bot", title: "Team", cue: 'Click "New Bot" to add a member, or click any Bot row to edit it.', also: ["tour-bot-list"] },
       { page: "phone", target: "tour-phone-pair", targets: ["tour-phone-show", "tour-phone-power"], title: "Connect", cue: "Turn phone access on, then click Show to get a one-time QR code and scan it on your phone.", also: ["tour-phone-power"] },
-      { page: "general", target: "tour-theme", title: "Appearance", cue: "Pick a theme, accent color, and layout here. Replay this guide anytime in About 马克.", also: ["tour-accent", "tour-layout"] }
+      { page: "general", target: "tour-theme", title: "Appearance", cue: "Pick a theme, accent color, and layout here. Replay this guide anytime in About 全能.", also: ["tour-accent", "tour-layout"] }
     ];
   }
   return SECTION_TOURS[mode] ?? [];

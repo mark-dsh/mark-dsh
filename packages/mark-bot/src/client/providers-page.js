@@ -57,7 +57,7 @@ function ProvidersPage({ actions, run: run2, Section: Section2, advanced = null 
 function keyState(key) {
   if (key === null) return null;
   if (!key.configured) return ["missing", t("Needs an API key")];
-  return key.writable ? ["set", t("Key set")] : ["outside", t("Key set outside 马克 Bot")];
+  return key.writable ? ["set", t("Key set")] : ["outside", t("Key set outside 全能 Bot")];
 }
 function ProviderRow({ provider, apply: apply2, actions, open, onToggle }) {
   const [confirm, setConfirm] = (0, import_react46.useState)(false);
@@ -85,7 +85,7 @@ function ProviderRow({ provider, apply: apply2, actions, open, onToggle }) {
       "div",
       { className: "bt-secret-edit" },
       provider.key?.writable ? (0, import_react46.createElement)(KeyEditor, { provider, apply: apply2, actions }) : null,
-      provider.key && !provider.key.writable ? (0, import_react46.createElement)("div", { className: "bt-set-hint" }, t("This key comes from outside 马克 Bot, such as an environment variable, and cannot be changed here.")) : null,
+      provider.key && !provider.key.writable ? (0, import_react46.createElement)("div", { className: "bt-set-hint" }, t("This key comes from outside 全能 Bot, such as an environment variable, and cannot be changed here.")) : null,
       provider.models.length > 0 ? (0, import_react46.createElement)(
         "div",
         { className: "bt-secret-edit-block" },

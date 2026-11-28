@@ -1,5 +1,5 @@
 // src/client/webfish-styles.js
-var WEBFISH_CSS = `/* MARK WEBFISH FAMILY · design-only adapter CSS. Namespace: .bt-mark.ywf-mark > svg.ds-char.ywf-char
+var WEBFISH_CSS = `/* 全能 WEBFISH FAMILY · design-only adapter CSS. Namespace: .bt-mark.ywf-mark > svg.ds-char.ywf-char
    Default STATIC. Live only data-live="live"; quiet/off/missing/unknown never animate.
    State rendering follows inner data-state. Integration MUST synchronize outer data-state and inner data-state.
    No production mapping, gaze or poke handlers included. */

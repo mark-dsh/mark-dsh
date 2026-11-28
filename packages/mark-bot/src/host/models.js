@@ -238,7 +238,7 @@ export function install(rt) {
   }
 
   // A local agent's model, by its full ref only, so a short name never moves a Bot onto
-  // a CLI. Its CLI is asked only when 马克 Bot does not know the model yet.
+  // a CLI. Its CLI is asked only when 全能 Bot does not know the model yet.
   async function resolveLocalModel(ref) {
     const { provider, model } = splitRef(ref)
     const known = await ctx.llm.listModels(provider).catch(() => [])

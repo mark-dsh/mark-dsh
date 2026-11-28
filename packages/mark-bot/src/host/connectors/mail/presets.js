@@ -14,7 +14,7 @@ export const presetOf = (address) => {
 
 // 163 and 126 answer "Unsafe Login" without the IMAP ID command (RFC 2971);
 // sending it for every server that supports ID is harmless elsewhere.
-export const IMAP_ID = { name: 'mark-bot', version: '0.1', vendor: '马克 Bot' }
+export const IMAP_ID = { name: 'mark-bot', version: '0.1', vendor: '全能 Bot' }
 
 export const mailSecretName = (address, suffix) => {
   const safe = String(address ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '_')

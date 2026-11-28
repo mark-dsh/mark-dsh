@@ -1,6 +1,6 @@
 // Approvals. A member's group Session is hidden, so DSH's approval card never shows
-// there and the turn would wait forever: 马克 Bot answers those requests itself, from
-// the group chat. A Bot's own chat keeps DSH's card, but 马克 Bot can answer those too
+// there and the turn would wait forever: 全能 Bot answers those requests itself, from
+// the group chat. A Bot's own chat keeps DSH's card, but 全能 Bot can answer those too
 // (IM chats, the phone app): the request is raced — whichever side answers first wins,
 // and the other card withdraws.
 import { randomUUID } from 'node:crypto'

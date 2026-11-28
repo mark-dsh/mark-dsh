@@ -73,7 +73,7 @@ export function validateCustom({ name, command, args }) {
   return clean
 }
 
-// The permission preset 马克 Bot gives the Bot, mapped to each driver's mode.
+// The permission preset 全能 Bot gives the Bot, mapped to each driver's mode.
 // An ACP agent that lists its modes gets one of them or none: an agent with no
 // matching mode keeps its own (see acp.js).
 export const MODES = {

@@ -2,11 +2,11 @@
 var import_react45 = require("react");
 var CHEER_MS = 1800;
 function botHint(update) {
-  if (update.phase === "installing") return t("Updating 马克…");
-  if (update.phase === "installed") return t("Restart DSH to start using 马克 {version}.", { version: update.installed ?? update.latest });
-  if (update.phase === "updated") return t("马克 {version} is installed.", { version: update.installed ?? update.latest });
+  if (update.phase === "installing") return t("Updating 全能…");
+  if (update.phase === "installed") return t("Restart DSH to start using 全能 {version}.", { version: update.installed ?? update.latest });
+  if (update.phase === "updated") return t("全能 {version} is installed.", { version: update.installed ?? update.latest });
   if (update.phase === "failed") return t("The update did not finish: {reason}", { reason: hostText(update.error ?? "") });
-  if (update.available) return t("马克 {version} is available", { version: update.latest });
+  if (update.available) return t("全能 {version} is available", { version: update.latest });
   if (update.source === "app") return t("Updates come with the desktop app.");
   if (update.enabled === false) return t("Update checks are off.");
   if (update.source === "path") return t("Installed from a local folder; update it there.");
@@ -39,7 +39,7 @@ function dshHint(dsh, shown) {
   if (dsh.phase === "installing") return t("Updating DSH…");
   if (dsh.phase === "installed") return t("Restart DSH to start using DSH {version}.", { version: dsh.installed ?? dsh.verified });
   if (dsh.phase === "failed") return t("The update did not finish: {reason}", { reason: hostText(dsh.error ?? "") });
-  if (dsh.available === false && dsh.blockedBy) return t("Update 马克 {version} first.", { version: dsh.blockedBy });
+  if (dsh.available === false && dsh.blockedBy) return t("Update 全能 {version} first.", { version: dsh.blockedBy });
   if (shown) return t("DSH {version} is available", { version: dsh.verified });
   return t("Version {version}", { version: dsh.current });
 }
@@ -89,7 +89,7 @@ function AboutPage({ useUpdate, actions, run: run2, Section: Section2, Row: Row4
       (0, import_react45.createElement)(
         "div",
         { className: "bt-about-copy" },
-        (0, import_react45.createElement)("span", { className: "bt-about-name" }, t("马克")),
+        (0, import_react45.createElement)("span", { className: "bt-about-name" }, t("全能")),
         update.current ? (0, import_react45.createElement)("span", { className: "bt-about-version" }, t("Version {version}", { version: update.current })) : null
       )
     ),
@@ -97,7 +97,7 @@ function AboutPage({ useUpdate, actions, run: run2, Section: Section2, Row: Row4
     (0, import_react45.createElement)(
       Section2,
       { key: "updates", title: t("Updates") },
-      (0, import_react45.createElement)(Row4, { label: t("马克"), hint: ownRow?.hint ?? botHint(update) }, botControl, update.available && update.notesUrl ? (0, import_react45.createElement)("a", linkProps(update.notesUrl), t("What's new")) : null),
+      (0, import_react45.createElement)(Row4, { label: t("全能"), hint: ownRow?.hint ?? botHint(update) }, botControl, update.available && update.notesUrl ? (0, import_react45.createElement)("a", linkProps(update.notesUrl), t("What's new")) : null),
       dsh?.current ? (0, import_react45.createElement)(Row4, { label: "DeepSeek Harness", hint: dshHint(dsh, dshShown) }, dshControl) : null
     ),
     (0, import_react45.createElement)(

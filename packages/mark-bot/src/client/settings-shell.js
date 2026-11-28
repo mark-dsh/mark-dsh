@@ -488,7 +488,7 @@ function installSettingsShell(ctx, { face, actions, ui: ui2, held }) {
   const disposers = [
     () => update.dispose(),
     // A profile that turned DSH's shell back on keeps it: the seat's child slots are then
-    // declared already, and Mark Bot's dialog stays on its own pages.
+    // declared already, and 全能 Bot's dialog stays on its own pages.
     slots.inject("sidebar.settings", () => {
       try {
         const off = slots.register({ name: "sidebar.settings", inject: shellFace, children: SETTINGS_CHILDREN }, SettingsShell);
@@ -498,7 +498,7 @@ function installSettingsShell(ctx, { face, actions, ui: ui2, held }) {
           off();
         };
       } catch (error) {
-        console.warn("[mark-bot] DSH settings shell is on; Mark Bot settings show its own pages only", error);
+        console.warn("[mark-bot] DSH settings shell is on; 全能 Bot settings show its own pages only", error);
         return () => {
         };
       }

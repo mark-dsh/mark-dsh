@@ -56,7 +56,7 @@ export function install(rt) {
       const roleLine = roleText !== '' && !instructions.includes(roleText) ? roleText : ''
       return [
         '# Your identity',
-        `You are ${bot.name}, a Bot on the user's team in Mark Bot.${bot.role ? ` Your role: ${bot.role}.` : ''}`,
+        `You are ${bot.name}, a Bot on the user's team in 全能 Bot.${bot.role ? ` Your role: ${bot.role}.` : ''}`,
         roleLine,
         personaFor(bot),
         bot.instructions ? `\n${bot.instructions}` : '',

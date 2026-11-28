@@ -90,7 +90,7 @@ function CliList({ agents, known, scanning, refresh, selected, onPick, actions }
 var RunModeSwitch = ({ mode, setMode }) => (0, import_react20.createElement)(
   Segmented,
   { label: t("Runs on"), value: mode },
-  (0, import_react20.createElement)("button", { type: "button", "aria-pressed": mode === "model", onClick: () => setMode("model") }, t("马克 Bot model")),
+  (0, import_react20.createElement)("button", { type: "button", "aria-pressed": mode === "model", onClick: () => setMode("model") }, t("全能 Bot model")),
   (0, import_react20.createElement)("button", { type: "button", "aria-pressed": mode === "local", onClick: () => setMode("local") }, t("Local agent"))
 );
 var ReadingModels = () => (0, import_react20.createElement)(
@@ -130,8 +130,8 @@ function RunModeCard({ bot, roster, actions, run: run2, Card: Card3 }) {
       (0, import_react20.createElement)(
         "span",
         { className: "bt-set-copy" },
-        (0, import_react20.createElement)("span", { className: "bt-bs-label" }, bot.engine === void 0 ? t("马克 Bot model") : engineName, bot.engine === void 0 ? null : (0, import_react20.createElement)(AgentBadge, { engine: bot.engine })),
-        (0, import_react20.createElement)("span", { className: "bt-set-hint" }, bot.engine === void 0 ? t("Answers with a model served by 马克 Bot, with 马克 Bot's tools.") : t("Answers through this CLI on your computer, with its own tools and sign-in."))
+        (0, import_react20.createElement)("span", { className: "bt-bs-label" }, bot.engine === void 0 ? t("全能 Bot model") : engineName, bot.engine === void 0 ? null : (0, import_react20.createElement)(AgentBadge, { engine: bot.engine })),
+        (0, import_react20.createElement)("span", { className: "bt-set-hint" }, bot.engine === void 0 ? t("Answers with a model served by 全能 Bot, with 全能 Bot's tools.") : t("Answers through this CLI on your computer, with its own tools and sign-in."))
       ),
       (0, import_react20.createElement)("button", { type: "button", className: "bt-soft bt-soft-sm", "aria-expanded": open, onClick: () => open ? setOpen(false) : start() }, open ? t("Cancel") : t("Change"))
     ),

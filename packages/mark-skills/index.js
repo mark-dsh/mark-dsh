@@ -1,4 +1,4 @@
-// 马克技能包（@mark/skills）· DSH 插件入口
+// 全能技能包（@mark/skills）· DSH 插件入口
 // 只做一件事：把包内 skills/<名字>/SKILL.md 注册成宿主的技能（ctx.skills provider）。
 // 技能的正文按需加载：list() 只给名字与描述，get() 才读全文——不把 39 份正文塞进上下文。
 //

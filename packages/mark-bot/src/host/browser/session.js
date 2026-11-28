@@ -94,7 +94,7 @@ function inspectWriteTarget(el, { url, mode, active = false, expected, click = f
   return kind ? action(kind, label) : null
 }
 
-// playwright-core ships with 马克 Bot and drives the desktop app's own browser; a
+// playwright-core ships with 全能 Bot and drives the desktop app's own browser; a
 // full playwright the user installed also brings its own Chromium build.
 async function loadChromium(playwrightUrl) {
   const loaded = playwrightUrl ? await import(playwrightUrl) : await import('playwright').catch(() => import('playwright-core'))

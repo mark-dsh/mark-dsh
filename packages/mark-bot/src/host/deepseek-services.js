@@ -210,7 +210,7 @@ export function install(rt) {
   async function describeKey() {
     const route = keyRoute()
     if (route.blocked !== undefined) {
-      return { ref: DEFAULT_REF, configured: false, reason: `马克 cannot tell the DeepSeek key from another server's: ${route.blocked}.` }
+      return { ref: DEFAULT_REF, configured: false, reason: `全能 cannot tell the DeepSeek key from another server's: ${route.blocked}.` }
     }
     const creds = credentials()
     if (creds === undefined) return { ref: route.ref, configured: false, reason: 'This DSH has no credential store.' }
@@ -312,7 +312,7 @@ export function install(rt) {
   // ---- Text to speech -----------------------------------------------------------
   async function synthesize(body, signal) {
     const prefs = servicePrefs(rt)
-    if (prefs.tts !== 'deepseek') throw unavailable('DeepSeek text-to-speech is off. Turn it on in 马克 settings.')
+    if (prefs.tts !== 'deepseek') throw unavailable('DeepSeek text-to-speech is off. Turn it on in 全能 settings.')
     const text = typeof body?.text === 'string' ? body.text : ''
     if (text.trim() === '') throw invalid('Give the text to read')
     const voice = body?.voice === undefined ? prefs.voice : String(body.voice)

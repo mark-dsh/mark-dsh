@@ -112,7 +112,7 @@ function toTraditional(text) {
   }
   let res = "";
   for (const ch of out) res += CHAR_MAP.get(ch) ?? ch;
-  return res.replaceAll("魚魚 Bot", "马克 Bot");
+  return res.replaceAll("魚魚 Bot", "全能 Bot");
 }
 function convertDict(dict) {
   const out = {};
@@ -129,14 +129,14 @@ var JA = {
   "Cannot reach the Server. Trying again…": "サーバーに接続できません。再試行しています…",
   "No phones yet": "スマートフォンはまだありません",
   "Off. Phones cannot reach this computer.": "オフ。スマートフォンからこのコンピューターに接続できません。",
-  "On. Paired phones can use Mark Bot here.": "オン。ペアリング済みのスマートフォンからここで 魚魚 Bot を使えます。",
+  "On. Paired phones can use 全能 Bot here.": "オン。ペアリング済みのスマートフォンからここで 魚魚 Bot を使えます。",
   "Pair a phone": "スマートフォンをペアリング",
   "Paired on {date}": "{date} にペアリング",
   "Phone": "スマートフォン",
   "Phone access": "スマートフォンからのアクセス",
   "Phone app": "スマートフォンアプリ",
   "Phones": "スマートフォン",
-  "Scan this code with the 马克 Bot app on your phone.": "スマートフォンの 马克 Bot アプリでこのコードをスキャンしてください。",
+  "Scan this code with the 全能 Bot app on your phone.": "スマートフォンの 全能 Bot アプリでこのコードをスキャンしてください。",
   "Server": "サーバー",
   "Show a QR code": "QR コードを表示",
   "The Relay Server that passes encrypted messages between your phone and this computer. It cannot read them.": "スマートフォンとこのコンピューターの間で暗号化されたメッセージを中継するサーバーです。内容は読めません。",
@@ -343,7 +343,7 @@ var JA = {
   "Classic Agent mode": "クラシック Agent モード",
   "Bot mode": "Bot モード",
   "Switch": "切り替え",
-  "Back to 马克 Bot": "马克 Bot に戻る",
+  "Back to 全能 Bot": "全能 Bot に戻る",
   "{model} is not available anymore. Pick another model for me.": "{model} は現在利用できません。別のモデルを選んでください。",
   "Hi, I'm {name}. I don't have a model yet. How do you want to set one up?": "こんにちは、{name} です。まだモデルが設定されていません。どのように設定しますか？",
   "Hi, I'm {name}. Pick a model for me first. You can change it later in my details.": "こんにちは、{name} です。まずは使用するモデルを選んでください。後から詳細画面で変更できます。",
@@ -360,11 +360,11 @@ var JA = {
   "Add a provider": "プロバイダーを追加",
   "Needs an API key": "API キーが必要",
   "Key set": "キー設定済み",
-  "Key set outside 马克 Bot": "马克 Bot 外でキー設定済み",
+  "Key set outside 全能 Bot": "全能 Bot 外でキー設定済み",
   "No models": "モデルなし",
   "{count} models": "{count} 個のモデル",
   "Runs on": "実行環境",
-  "马克 Bot model": "马克 Bot モデル",
+  "全能 Bot model": "全能 Bot モデル",
   "Local agent": "ローカルエージェント",
   "CLI default": "CLI デフォルト",
   "Signed in": "サインイン済み",
@@ -372,7 +372,7 @@ var JA = {
   "Sign-in unknown": "サインイン状態不明",
   "Looking for agent CLIs…": "エージェント CLI を検索中…",
   "Reading models…": "モデルを読み込み中…",
-  "Answers with a model served by 马克 Bot, with 马克 Bot's tools.": "马克 Bot のモデルとツールを使って応答します。",
+  "Answers with a model served by 全能 Bot, with 全能 Bot's tools.": "全能 Bot のモデルとツールを使って応答します。",
   "Answers through this CLI on your computer, with its own tools and sign-in.": "このコンピュータ上の CLI を通じて、自身のツールとサインイン情報で応答します。",
   "Change what {name} runs on?": "{name} の実行環境を変更しますか？",
   "Its own chat starts a new part with a handoff before the next turn.": "次のターンの前に、個別チャットは引き継ぎを行って新しいパートを開始します。",
@@ -405,7 +405,7 @@ var JA = {
   "Current session": "現在のセッション",
   "This page could not be shown.": "このページを表示できませんでした。",
   "Current": "現在",
-  "This key comes from outside 马克 Bot, such as an environment variable, and cannot be changed here.": "このキーは環境変数など 马克 Bot の外部で設定されているため、ここでは変更できません。",
+  "This key comes from outside 全能 Bot, such as an environment variable, and cannot be changed here.": "このキーは環境変数など 全能 Bot の外部で設定されているため、ここでは変更できません。",
   "and {count} more": "他 {count} 件",
   "Remove {name}? Bots on its models need another model.": "{name} を削除しますか？このモデルを使用している Bot には別のモデルを設定する必要があります。",
   "Remove provider": "プロバイダーを削除",
@@ -471,7 +471,7 @@ var JA = {
   "HTTP status": "HTTP ステータス",
   "Request ID": "リクエスト ID",
   "Provider message": "プロバイダーのメッセージ",
-  "马克 Bot": "马克 Bot",
+  "全能 Bot": "全能 Bot",
   "Message {name}": "{name} にメッセージを送信",
   "Message": "メッセージ",
   "Press Enter to steer queued messages": "Enter キーで待機中のメッセージを割り込み送信",
@@ -785,7 +785,7 @@ var JA = {
   "No group chats yet.": "グループチャットはまだありません。",
   "A group chat lets several Bots work on one thing with you.": "グループチャットでは、複数の Bot と一緒に 1 つのテーマに取り組めます。",
   "Back to group chats": "グループチャット一覧に戻る",
-  "Mark Bot settings": "魚魚 Bot 設定",
+  "全能 Bot settings": "魚魚 Bot 設定",
   "Settings pages": "設定ページ",
   "Advanced settings": "詳細設定",
   "Back to models": "モデルに戻る",
@@ -847,14 +847,14 @@ var JA = {
   "{n} min": "{n} 分",
   "{n} h": "{n} 時間",
   "{n} d": "{n} 日",
-  "马克 Bot {version} is available": "马克 Bot {version} が利用可能です",
-  "Updating 马克 Bot…": "马克 Bot を更新中…",
-  "马克 Bot {version} is installed. Restart DSH to use it.": "马克 Bot {version} をインストールしました。DSH を再起動すると反映されます。",
-  "马克 Bot {version} is installed.": "马克 Bot {version} がインストールされています。",
-  "马克 Bot update": "马克 Bot のアップデート",
-  "马克 Bot {version}": "马克 Bot {version}",
+  "全能 Bot {version} is available": "全能 Bot {version} が利用可能です",
+  "Updating 全能 Bot…": "全能 Bot を更新中…",
+  "全能 Bot {version} is installed. Restart DSH to use it.": "全能 Bot {version} をインストールしました。DSH を再起動すると反映されます。",
+  "全能 Bot {version} is installed.": "全能 Bot {version} がインストールされています。",
+  "全能 Bot update": "全能 Bot のアップデート",
+  "全能 Bot {version}": "全能 Bot {version}",
   "Update installed": "アップデート完了",
-  "Restart DSH to start using 马克 Bot {version}.": "DSH を再起動して 马克 Bot {version} の使用を開始してください。",
+  "Restart DSH to start using 全能 Bot {version}.": "DSH を再起動して 全能 Bot {version} の使用を開始してください。",
   "You have {version}.": "現在のバージョンは {version} です。",
   "The update did not finish: {reason}": "アップデートが完了しませんでした: {reason}",
   "What's new": "新機能・更新内容",
@@ -864,7 +864,7 @@ var JA = {
   "DSH update": "DSH のアップデート",
   "DSH {version}": "DSH {version}",
   "Restart DSH to start using DSH {version}.": "DSH を再起動して DSH {version} の使用を開始してください。",
-  "Update 马克 Bot {version} first.": "先に 马克 Bot {version} を更新してください。",
+  "Update 全能 Bot {version} first.": "先に 全能 Bot {version} を更新してください。",
   "Open updates": "アップデートを開く",
   "Messages": "メッセージ",
   "Commands": "コマンド",
@@ -1297,7 +1297,7 @@ var JA = {
   "Compared with the day before": "前日と比較",
   "Compared with the {count} days before": "その前の {count} 日間と比較",
   "{share}% of all usage from {span}": "{span} の全使用量の {share}%",
-  "About 马克 Bot": "马克 Bot について",
+  "About 全能 Bot": "全能 Bot について",
   "Version {version}": "バージョン {version}",
   "Updates": "アップデート",
   "Check for updates": "アップデートを確認",
@@ -1331,7 +1331,7 @@ var JA = {
   "Recent errors": "最近のエラー",
   "Recent errors · {count}": "最近のエラー · {count}",
   "No errors recorded.": "記録されたエラーはありません。",
-  "Failed model calls and 马克 Bot problems show here, newest first.": "失敗したモデル呼び出しや 马克 Bot の問題が新しい順に表示されます。",
+  "Failed model calls and 全能 Bot problems show here, newest first.": "失敗したモデル呼び出しや 全能 Bot の問題が新しい順に表示されます。",
   "Model call": "モデル呼び出し",
   "This window": "このウィンドウ",
   "Error log": "エラーログ",
@@ -1629,14 +1629,14 @@ var JA = {
   "This side chat is no longer here.": "このサイドチャットはすでに存在しません。",
   "This side question is no longer here.": "このサイド質問はすでに存在しません。",
   "This Bot has not called a model yet. Send a normal message first.": "この Bot はまだモデルを呼び出していません。先に通常のメッセージを送信してください。",
-  "Mark Bot restarted before this answer finished.": "回答が完了する前に 魚魚 Bot が再起動しました。",
+  "全能 Bot restarted before this answer finished.": "回答が完了する前に 魚魚 Bot が再起動しました。",
   "The model called a tool again after being told not to, so this aside was not answered.": "ツールを呼び出さないよう指示された後もモデルがツールを呼び出したため、このサイド質問には回答できませんでした。",
   "The model wrote nothing.": "モデルからの出力がありませんでした。",
   "Nothing to ask": "質問する内容がありません",
   "Nothing to open": "開く対象がありません",
   "Nothing to cancel": "キャンセルする対象がありません",
   "Nothing to close": "閉じる対象がありません",
-  "马克 Bot is still loading this chat.": "马克 Bot はまだこのチャットを読み込み中です。",
+  "全能 Bot is still loading this chat.": "全能 Bot はまだこのチャットを読み込み中です。",
   "Computer use": "コンピュータ操作",
   "Computer": "コンピュータ",
   "Control": "操作",
@@ -1687,7 +1687,7 @@ var JA = {
 var HOST_ERRORS_JA = [
   [/^Could not reach the mail server at (.+)\. Check the server address\.$/, "メールサーバー $1 に接続できませんでした。サーバーアドレスを確認してください。"],
   [/^Model (.+) is not available\. Available: (.*)$/, "モデル $1 は利用できません。利用可能: $2"],
-  [/^The API key for (.+) is set outside Mark Bot and cannot be changed here$/, "$1 の API キーは 魚魚 Bot の外部で設定されているため、ここでは変更できません"],
+  [/^The API key for (.+) is set outside 全能 Bot and cannot be changed here$/, "$1 の API キーは 魚魚 Bot の外部で設定されているため、ここでは変更できません"],
   [/^(.+) takes no API key here$/, "$1 にはここで API キーを設定できません"],
   [/^(.+) is already set up$/, "$1 はすでに設定されています"],
   [/^DSH offers no provider (.+)$/, "DSH にはプロバイダー $1 がありません"],
@@ -2388,14 +2388,14 @@ var KO = {
   "Cannot reach the Server. Trying again…": "서버에 연결할 수 없습니다. 다시 시도하는 중…",
   "No phones yet": "아직 휴대폰이 없습니다",
   "Off. Phones cannot reach this computer.": "꺼짐. 휴대폰에서 이 컴퓨터에 연결할 수 없습니다.",
-  "On. Paired phones can use Mark Bot here.": "켜짐. 페어링된 휴대폰에서 여기의 Mark Bot을 사용할 수 있습니다.",
+  "On. Paired phones can use 全能 Bot here.": "켜짐. 페어링된 휴대폰에서 여기의 全能 Bot을 사용할 수 있습니다.",
   "Pair a phone": "휴대폰 페어링",
   "Paired on {date}": "{date}에 페어링됨",
   "Phone": "휴대폰",
   "Phone access": "휴대폰 접근",
   "Phone app": "휴대폰 앱",
   "Phones": "휴대폰",
-  "Scan this code with the 马克 Bot app on your phone.": "휴대폰의 马克 Bot 앱으로 이 코드를 스캔하세요.",
+  "Scan this code with the 全能 Bot app on your phone.": "휴대폰의 全能 Bot 앱으로 이 코드를 스캔하세요.",
   "Server": "서버",
   "Show a QR code": "QR 코드 표시",
   "The Relay Server that passes encrypted messages between your phone and this computer. It cannot read them.": "휴대폰과 이 컴퓨터 사이에서 암호화된 메시지를 전달하는 중계 서버입니다. 내용은 읽을 수 없습니다.",
@@ -2604,7 +2604,7 @@ var KO = {
   "Classic Agent mode": "클래식 Agent 모드",
   "Bot mode": "Bot 모드",
   "Switch": "전환",
-  "Back to 马克 Bot": "马克 Bot로 돌아가기",
+  "Back to 全能 Bot": "全能 Bot로 돌아가기",
   "{model} is not available anymore. Pick another model for me.": "{model} 모델을 더 이상 사용할 수 없습니다. 다른 모델을 선택해 주세요.",
   "Hi, I'm {name}. I don't have a model yet. How do you want to set one up?": "안녕하세요, {name}입니다. 아직 사용할 모델이 없습니다. 어떻게 설정할까요?",
   "Hi, I'm {name}. Pick a model for me first. You can change it later in my details.": "안녕하세요, {name}입니다. 먼저 사용할 모델을 선택해 주세요. 나중에 상세 정보에서 변경할 수 있습니다.",
@@ -2622,12 +2622,12 @@ var KO = {
   "Add a provider": "제공자 추가",
   "Needs an API key": "API 키 필요",
   "Key set": "키 설정됨",
-  "Key set outside 马克 Bot": "马克 Bot 외부에서 키 설정됨",
+  "Key set outside 全能 Bot": "全能 Bot 외부에서 키 설정됨",
   "No models": "모델 없음",
   "{count} models": "모델 {count}개",
   // What a Bot runs on
   "Runs on": "실행 방식",
-  "马克 Bot model": "马克 Bot 모델",
+  "全能 Bot model": "全能 Bot 모델",
   "Local agent": "로컬 Agent",
   "CLI default": "CLI 기본값",
   "Signed in": "로그인됨",
@@ -2635,7 +2635,7 @@ var KO = {
   "Sign-in unknown": "로그인 상태 알 수 없음",
   "Looking for agent CLIs…": "Agent CLI 찾는 중…",
   "Reading models…": "모델 읽는 중…",
-  "Answers with a model served by 马克 Bot, with 马克 Bot's tools.": "马克 Bot에서 제공하는 모델과 马克 Bot의 도구로 응답합니다.",
+  "Answers with a model served by 全能 Bot, with 全能 Bot's tools.": "全能 Bot에서 제공하는 모델과 全能 Bot의 도구로 응답합니다.",
   "Answers through this CLI on your computer, with its own tools and sign-in.": "컴퓨터의 이 CLI를 통해 자체 도구와 로그인 계정으로 응답합니다.",
   "Change what {name} runs on?": "{name}의 실행 방식을 변경하시겠습니까?",
   "Its own chat starts a new part with a handoff before the next turn.": "다음 차례 전에 개인 대화가 인수인계와 함께 새 구간으로 시작됩니다.",
@@ -2669,7 +2669,7 @@ var KO = {
   "Current session": "현재 세션",
   "This page could not be shown.": "이 페이지를 표시할 수 없습니다.",
   "Current": "현재",
-  "This key comes from outside 马克 Bot, such as an environment variable, and cannot be changed here.": "이 키는 환경 변수 등 马克 Bot 외부에서 설정되었으므로 여기서 변경할 수 없습니다.",
+  "This key comes from outside 全能 Bot, such as an environment variable, and cannot be changed here.": "이 키는 환경 변수 등 全能 Bot 외부에서 설정되었으므로 여기서 변경할 수 없습니다.",
   "and {count} more": "외 {count}개",
   "Remove {name}? Bots on its models need another model.": "{name} 제공자를 삭제하시겠습니까? 해당 모델을 사용하는 Bot은 다른 모델을 선택해야 합니다.",
   "Remove provider": "제공자 삭제",
@@ -2736,7 +2736,7 @@ var KO = {
   "HTTP status": "HTTP 상태 코드",
   "Request ID": "요청 ID",
   "Provider message": "원본 메시지",
-  "马克": "马克 Bot",
+  "全能": "全能 Bot",
   // Header
   "Message {name}": "{name}에게 메시지 보내기",
   Message: "메시지 보내기",
@@ -3063,7 +3063,7 @@ var KO = {
   "No group chats yet.": "아직 그룹 채팅이 없습니다.",
   "A group chat lets several Bots work on one thing with you.": "그룹 채팅에서는 여러 Bot이 사용자와 함께 하나의 작업을 수행합니다.",
   "Back to group chats": "그룹 채팅 목록으로 돌아가기",
-  "Mark Bot settings": "Mark Bot 설정",
+  "全能 Bot settings": "全能 Bot 설정",
   "Settings pages": "설정 페이지",
   "Advanced settings": "고급 설정",
   "Back to models": "모델로 돌아가기",
@@ -3131,14 +3131,14 @@ var KO = {
   "{n} h": "{n}시간",
   "{n} d": "{n}일",
   // Plugin updates
-  "马克 {version} is available": "马克 Bot {version} 업데이트 가능",
-  "Updating 马克…": "马克 Bot 업데이트 중…",
-  "马克 Bot {version} is installed. Restart DSH to use it.": "马克 Bot {version}이(가) 설치되었습니다. 적용하려면 DSH를 재시작하세요.",
-  "马克 {version} is installed.": "马克 Bot {version}이(가) 설치되었습니다.",
-  "马克 Bot update": "马克 Bot 업데이트",
-  "马克 Bot {version}": "马克 Bot {version}",
+  "全能 {version} is available": "全能 Bot {version} 업데이트 가능",
+  "Updating 全能…": "全能 Bot 업데이트 중…",
+  "全能 Bot {version} is installed. Restart DSH to use it.": "全能 Bot {version}이(가) 설치되었습니다. 적용하려면 DSH를 재시작하세요.",
+  "全能 {version} is installed.": "全能 Bot {version}이(가) 설치되었습니다.",
+  "全能 Bot update": "全能 Bot 업데이트",
+  "全能 Bot {version}": "全能 Bot {version}",
   "Update installed": "업데이트 설치됨",
-  "Restart DSH to start using 马克 {version}.": "马克 Bot {version} 사용을 시작하려면 DSH를 재시작하세요.",
+  "Restart DSH to start using 全能 {version}.": "全能 Bot {version} 사용을 시작하려면 DSH를 재시작하세요.",
   "You have {version}.": "현재 버전: {version}",
   "The update did not finish: {reason}": "업데이트를 완료하지 못했습니다: {reason}",
   "What's new": "새로운 기능",
@@ -3148,7 +3148,7 @@ var KO = {
   "DSH update": "DSH 업데이트",
   "DSH {version}": "DSH {version}",
   "Restart DSH to start using DSH {version}.": "DSH {version} 사용을 시작하려면 DSH를 재시작하세요.",
-  "Update 马克 {version} first.": "먼저 马克 Bot {version}을(를) 업데이트하세요.",
+  "Update 全能 {version} first.": "먼저 全能 Bot {version}을(를) 업데이트하세요.",
   "Open updates": "업데이트 열기",
   // Command palette
   Messages: "메시지",
@@ -3594,7 +3594,7 @@ var KO = {
   "Compared with the {count} days before": "이전 {count}일 대비",
   "{share}% of all usage from {span}": "{span} 전체 사용량의 {share}%",
   // About
-  "About 马克 Bot": "马克 Bot 정보",
+  "About 全能 Bot": "全能 Bot 정보",
   "Version {version}": "버전 {version}",
   Updates: "업데이트",
   "Check for updates": "업데이트 확인",
@@ -3629,7 +3629,7 @@ var KO = {
   "Recent errors": "최근 오류",
   "Recent errors · {count}": "최근 오류 · {count}",
   "No errors recorded.": "기록된 오류가 없습니다.",
-  "Failed model calls and 马克 problems show here, newest first.": "모델 호출 실패와 马克 Bot 문제가 최신순으로 여기에 표시됩니다.",
+  "Failed model calls and 全能 problems show here, newest first.": "모델 호출 실패와 全能 Bot 문제가 최신순으로 여기에 표시됩니다.",
   "Model call": "모델 호출",
   "This window": "이 창",
   "Error log": "오류 로그",
@@ -3931,14 +3931,14 @@ var KO = {
   "This side chat is no longer here.": "이 사이드 채팅은 더 이상 존재하지 않습니다.",
   "This side question is no longer here.": "이 사이드 질문은 더 이상 존재하지 않습니다.",
   "This Bot has not called a model yet. Send a normal message first.": "이 Bot은 아직 모델을 호출한 적이 없습니다. 먼저 일반 메시지를 보내세요.",
-  "Mark Bot restarted before this answer finished.": "답변이 완료되기 전에 Mark Bot이 재시작되었습니다.",
+  "全能 Bot restarted before this answer finished.": "답변이 완료되기 전에 全能 Bot이 재시작되었습니다.",
   "The model called a tool again after being told not to, so this aside was not answered.": "도구를 호출하지 않도록 요청받은 후에도 모델이 다시 도구를 호출하여 이번 사이드 질문에 답변하지 못했습니다.",
   "The model wrote nothing.": "모델이 아무 내용도 작성하지 않았습니다.",
   "Nothing to ask": "질문할 내용이 없습니다",
   "Nothing to open": "열 내용이 없습니다",
   "Nothing to cancel": "취소할 내용이 없습니다",
   "Nothing to close": "닫을 내용이 없습니다",
-  "马克 Bot is still loading this chat.": "马克 Bot이 아직 이 대화를 불러오는 중입니다.",
+  "全能 Bot is still loading this chat.": "全能 Bot이 아직 이 대화를 불러오는 중입니다.",
   // Computer use
   "Computer use": "컴퓨터 제어",
   "Computer": "컴퓨터",
@@ -3990,7 +3990,7 @@ var KO = {
 var HOST_ERRORS_KO = [
   [/^Could not reach the mail server at (.+)\. Check the server address\.$/, "메일 서버 $1에 연결할 수 없습니다. 서버 주소를 확인하세요."],
   [/^Model (.+) is not available\. Available: (.*)$/, "모델 $1을(를) 사용할 수 없습니다. 사용 가능: $2"],
-  [/^The API key for (.+) is set outside Mark Bot and cannot be changed here$/, "$1의 API 키는 Mark Bot 외부에서 설정되어 여기서 변경할 수 없습니다"],
+  [/^The API key for (.+) is set outside 全能 Bot and cannot be changed here$/, "$1의 API 키는 全能 Bot 외부에서 설정되어 여기서 변경할 수 없습니다"],
   [/^(.+) takes no API key here$/, "$1에는 여기서 API 키를 입력할 수 없습니다"],
   [/^(.+) is already set up$/, "$1은(는) 이미 설정되어 있습니다"],
   [/^DSH offers no provider (.+)$/, "DSH에 $1 제공자가 없습니다"],
@@ -4692,14 +4692,14 @@ var ES = {
   "Cannot reach the Server. Trying again…": "No se puede conectar con el servidor. Reintentando…",
   "No phones yet": "Aún no hay teléfonos",
   "Off. Phones cannot reach this computer.": "Desactivado. Los teléfonos no pueden conectarse a este ordenador.",
-  "On. Paired phones can use Mark Bot here.": "Activado. Los teléfonos vinculados pueden usar Mark Bot aquí.",
+  "On. Paired phones can use 全能 Bot here.": "Activado. Los teléfonos vinculados pueden usar 全能 Bot aquí.",
   "Pair a phone": "Vincular un teléfono",
   "Paired on {date}": "Vinculado el {date}",
   "Phone": "Teléfono",
   "Phone access": "Acceso desde el teléfono",
   "Phone app": "App para el teléfono",
   "Phones": "Teléfonos",
-  "Scan this code with the 马克 Bot app on your phone.": "Escanea este código con la app 马克 Bot de tu teléfono.",
+  "Scan this code with the 全能 Bot app on your phone.": "Escanea este código con la app 全能 Bot de tu teléfono.",
   "Server": "Servidor",
   "Show a QR code": "Mostrar un código QR",
   "The Relay Server that passes encrypted messages between your phone and this computer. It cannot read them.": "El servidor de retransmisión que pasa los mensajes cifrados entre tu teléfono y este ordenador. No puede leerlos.",
@@ -4908,7 +4908,7 @@ var ES = {
   "Classic Agent mode": "Modo Agente clásico",
   "Bot mode": "Modo Bot",
   "Switch": "Cambiar",
-  "Back to 马克 Bot": "Volver a 马克 Bot",
+  "Back to 全能 Bot": "Volver a 全能 Bot",
   "{model} is not available anymore. Pick another model for me.": "{model} ya no está disponible. Elige otro modelo para mí.",
   "Hi, I'm {name}. I don't have a model yet. How do you want to set one up?": "Hola, soy {name}. Aún no tengo un modelo. ¿Cómo quieres configurarlo?",
   "Hi, I'm {name}. Pick a model for me first. You can change it later in my details.": "Hola, soy {name}. Elige primero un modelo para mí. Podrás cambiarlo después en mis detalles.",
@@ -4926,12 +4926,12 @@ var ES = {
   "Add a provider": "Añadir proveedor",
   "Needs an API key": "Requiere clave API",
   "Key set": "Clave configurada",
-  "Key set outside 马克 Bot": "Clave configurada fuera de 马克 Bot",
+  "Key set outside 全能 Bot": "Clave configurada fuera de 全能 Bot",
   "No models": "Sin modelos",
   "{count} models": "{count} modelos",
   // What a Bot runs on
   "Runs on": "Se ejecuta en",
-  "马克 Bot model": "Modelo de 马克 Bot",
+  "全能 Bot model": "Modelo de 全能 Bot",
   "Local agent": "Agente local",
   "CLI default": "Predeterminado del CLI",
   "Signed in": "Sesión iniciada",
@@ -4939,7 +4939,7 @@ var ES = {
   "Sign-in unknown": "Estado de sesión desconocido",
   "Looking for agent CLIs…": "Buscando CLIs de agentes…",
   "Reading models…": "Leyendo modelos…",
-  "Answers with a model served by 马克 Bot, with 马克 Bot's tools.": "Responde con un modelo servido por 马克 Bot, usando las herramientas de 马克 Bot.",
+  "Answers with a model served by 全能 Bot, with 全能 Bot's tools.": "Responde con un modelo servido por 全能 Bot, usando las herramientas de 全能 Bot.",
   "Answers through this CLI on your computer, with its own tools and sign-in.": "Responde mediante este CLI en tu ordenador, con sus propias herramientas e inicio de sesión.",
   "Change what {name} runs on?": "¿Cambiar en qué se ejecuta {name}?",
   "Its own chat starts a new part with a handoff before the next turn.": "Su propio chat iniciará una nueva sección con traspaso antes del siguiente turno.",
@@ -4973,7 +4973,7 @@ var ES = {
   "Current session": "Sesión actual",
   "This page could not be shown.": "No se pudo mostrar esta página.",
   "Current": "Actual",
-  "This key comes from outside 马克 Bot, such as an environment variable, and cannot be changed here.": "Esta clave proviene de fuera de 马克 Bot, como una variable de entorno, y no se puede cambiar aquí.",
+  "This key comes from outside 全能 Bot, such as an environment variable, and cannot be changed here.": "Esta clave proviene de fuera de 全能 Bot, como una variable de entorno, y no se puede cambiar aquí.",
   "and {count} more": "y {count} más",
   "Remove {name}? Bots on its models need another model.": "¿Quitar {name}? Los Bots que usen sus modelos necesitarán otro modelo.",
   "Remove provider": "Quitar proveedor",
@@ -5040,7 +5040,7 @@ var ES = {
   "HTTP status": "Estado HTTP",
   "Request ID": "ID de solicitud",
   "Provider message": "Mensaje del proveedor",
-  "马克": "马克 Bot",
+  "全能": "全能 Bot",
   // Header
   "Message {name}": "Enviar mensaje a {name}",
   Message: "Mensaje",
@@ -5367,7 +5367,7 @@ var ES = {
   "No group chats yet.": "Aún no hay chats grupales.",
   "A group chat lets several Bots work on one thing with you.": "Un chat grupal permite que varios Bots trabajen contigo en un mismo asunto.",
   "Back to group chats": "Volver a chats grupales",
-  "Mark Bot settings": "Ajustes de Mark Bot",
+  "全能 Bot settings": "Ajustes de 全能 Bot",
   "Settings pages": "Páginas de ajustes",
   "Advanced settings": "Ajustes avanzados",
   "Back to models": "Volver a modelos",
@@ -5435,14 +5435,14 @@ var ES = {
   "{n} h": "{n} h",
   "{n} d": "{n} d",
   // Plugin updates
-  "马克 {version} is available": "马克 Bot {version} está disponible",
-  "Updating 马克…": "Actualizando 马克 Bot…",
-  "马克 Bot {version} is installed. Restart DSH to use it.": "马克 Bot {version} está instalado. Reinicia DSH para usarlo.",
-  "马克 {version} is installed.": "马克 Bot {version} está instalado.",
-  "马克 Bot update": "Actualización de 马克 Bot",
-  "马克 Bot {version}": "马克 Bot {version}",
+  "全能 {version} is available": "全能 Bot {version} está disponible",
+  "Updating 全能…": "Actualizando 全能 Bot…",
+  "全能 Bot {version} is installed. Restart DSH to use it.": "全能 Bot {version} está instalado. Reinicia DSH para usarlo.",
+  "全能 {version} is installed.": "全能 Bot {version} está instalado.",
+  "全能 Bot update": "Actualización de 全能 Bot",
+  "全能 Bot {version}": "全能 Bot {version}",
   "Update installed": "Actualización instalada",
-  "Restart DSH to start using 马克 {version}.": "Reinicia DSH para empezar a usar 马克 Bot {version}.",
+  "Restart DSH to start using 全能 {version}.": "Reinicia DSH para empezar a usar 全能 Bot {version}.",
   "You have {version}.": "Tienes la versión {version}.",
   "The update did not finish: {reason}": "La actualización no terminó: {reason}",
   "What's new": "Novedades",
@@ -5452,7 +5452,7 @@ var ES = {
   "DSH update": "Actualización de DSH",
   "DSH {version}": "DSH {version}",
   "Restart DSH to start using DSH {version}.": "Reinicia DSH para empezar a usar DSH {version}.",
-  "Update 马克 {version} first.": "Actualiza primero 马克 Bot {version}.",
+  "Update 全能 {version} first.": "Actualiza primero 全能 Bot {version}.",
   "Open updates": "Abrir actualizaciones",
   // Command palette
   Messages: "Mensajes",
@@ -5898,7 +5898,7 @@ var ES = {
   "Compared with the {count} days before": "En comparación con los {count} días anteriores",
   "{share}% of all usage from {span}": "{share}% de todo el uso de {span}",
   // About
-  "About 马克 Bot": "Acerca de 马克 Bot",
+  "About 全能 Bot": "Acerca de 全能 Bot",
   "Version {version}": "Versión {version}",
   Updates: "Actualizaciones",
   "Check for updates": "Buscar actualizaciones",
@@ -5933,7 +5933,7 @@ var ES = {
   "Recent errors": "Errores recientes",
   "Recent errors · {count}": "Errores recientes · {count}",
   "No errors recorded.": "No hay errores registrados.",
-  "Failed model calls and 马克 problems show here, newest first.": "Las llamadas a modelos fallidas y los problemas de 马克 Bot se muestran aquí, los más recientes primero.",
+  "Failed model calls and 全能 problems show here, newest first.": "Las llamadas a modelos fallidas y los problemas de 全能 Bot se muestran aquí, los más recientes primero.",
   "Model call": "Llamada al modelo",
   "This window": "Esta ventana",
   "Error log": "Registro de errores",
@@ -6235,14 +6235,14 @@ var ES = {
   "This side chat is no longer here.": "Este chat lateral ya no está aquí.",
   "This side question is no longer here.": "Esta pregunta lateral ya no está aquí.",
   "This Bot has not called a model yet. Send a normal message first.": "Este Bot aún no ha llamado a ningún modelo. Envía primero un mensaje normal.",
-  "Mark Bot restarted before this answer finished.": "Mark Bot se reinició antes de que terminara esta respuesta.",
+  "全能 Bot restarted before this answer finished.": "全能 Bot se reinició antes de que terminara esta respuesta.",
   "The model called a tool again after being told not to, so this aside was not answered.": "El modelo volvió a llamar a una herramienta después de indicarle que no lo hiciera, por lo que esta consulta lateral no recibió respuesta.",
   "The model wrote nothing.": "El modelo no escribió nada.",
   "Nothing to ask": "Nada que preguntar",
   "Nothing to open": "Nada que abrir",
   "Nothing to cancel": "Nada que cancelar",
   "Nothing to close": "Nada que cerrar",
-  "马克 Bot is still loading this chat.": "马克 Bot aún está cargando este chat.",
+  "全能 Bot is still loading this chat.": "全能 Bot aún está cargando este chat.",
   // Computer use
   "Computer use": "Uso del ordenador",
   "Computer": "Ordenador",
@@ -6294,7 +6294,7 @@ var ES = {
 var HOST_ERRORS_ES = [
   [/^Could not reach the mail server at (.+)\. Check the server address\.$/, "No se pudo conectar con el servidor de correo en $1. Comprueba la dirección del servidor."],
   [/^Model (.+) is not available\. Available: (.*)$/, "El modelo $1 no está disponible. Disponibles: $2"],
-  [/^The API key for (.+) is set outside Mark Bot and cannot be changed here$/, "La clave API de $1 está configurada fuera de Mark Bot y no se puede cambiar aquí"],
+  [/^The API key for (.+) is set outside 全能 Bot and cannot be changed here$/, "La clave API de $1 está configurada fuera de 全能 Bot y no se puede cambiar aquí"],
   [/^(.+) takes no API key here$/, "$1 no admite clave API aquí"],
   [/^(.+) is already set up$/, "$1 ya está configurado"],
   [/^DSH offers no provider (.+)$/, "DSH no ofrece el proveedor $1"],
@@ -6996,14 +6996,14 @@ var FR = {
   "Cannot reach the Server. Trying again…": "Impossible de joindre le serveur. Nouvel essai…",
   "No phones yet": "Aucun téléphone pour l’instant",
   "Off. Phones cannot reach this computer.": "Désactivé. Les téléphones ne peuvent pas joindre cet ordinateur.",
-  "On. Paired phones can use Mark Bot here.": "Activé. Les téléphones associés peuvent utiliser Mark Bot ici.",
+  "On. Paired phones can use 全能 Bot here.": "Activé. Les téléphones associés peuvent utiliser 全能 Bot ici.",
   "Pair a phone": "Associer un téléphone",
   "Paired on {date}": "Associé le {date}",
   "Phone": "Téléphone",
   "Phone access": "Accès depuis le téléphone",
   "Phone app": "App mobile",
   "Phones": "Téléphones",
-  "Scan this code with the 马克 Bot app on your phone.": "Scannez ce code avec l’app 马克 Bot sur votre téléphone.",
+  "Scan this code with the 全能 Bot app on your phone.": "Scannez ce code avec l’app 全能 Bot sur votre téléphone.",
   "Server": "Serveur",
   "Show a QR code": "Afficher un code QR",
   "The Relay Server that passes encrypted messages between your phone and this computer. It cannot read them.": "Le serveur relais qui transmet les messages chiffrés entre votre téléphone et cet ordinateur. Il ne peut pas les lire.",
@@ -7210,7 +7210,7 @@ var FR = {
   "Classic Agent mode": "Mode Agent classique",
   "Bot mode": "Mode Bot",
   "Switch": "Basculer",
-  "Back to 马克 Bot": "Retour à 马克 Bot",
+  "Back to 全能 Bot": "Retour à 全能 Bot",
   "{model} is not available anymore. Pick another model for me.": "{model} n’est plus disponible. Choisissez-moi un autre modèle.",
   "Hi, I'm {name}. I don't have a model yet. How do you want to set one up?": "Bonjour, je suis {name}. Je n’ai pas encore de modèle. Comment souhaitez-vous en configurer un ?",
   "Hi, I'm {name}. Pick a model for me first. You can change it later in my details.": "Bonjour, je suis {name}. Choisissez-moi d’abord un modèle. Vous pourrez le modifier plus tard dans mes détails.",
@@ -7227,11 +7227,11 @@ var FR = {
   "Add a provider": "Ajouter un fournisseur",
   "Needs an API key": "Clé API requise",
   "Key set": "Clé configurée",
-  "Key set outside 马克 Bot": "Clé configurée hors de 马克 Bot",
+  "Key set outside 全能 Bot": "Clé configurée hors de 全能 Bot",
   "No models": "Aucun modèle",
   "{count} models": "{count} modèles",
   "Runs on": "Fonctionne sur",
-  "马克 Bot model": "Modèle 马克 Bot",
+  "全能 Bot model": "Modèle 全能 Bot",
   "Local agent": "Agent local",
   "CLI default": "Valeur par défaut du CLI",
   "Signed in": "Connecté",
@@ -7239,7 +7239,7 @@ var FR = {
   "Sign-in unknown": "État de connexion inconnu",
   "Looking for agent CLIs…": "Recherche de CLI d’agent…",
   "Reading models…": "Lecture des modèles…",
-  "Answers with a model served by 马克 Bot, with 马克 Bot's tools.": "Répond avec un modèle fourni par 马克 Bot et les outils de 马克 Bot.",
+  "Answers with a model served by 全能 Bot, with 全能 Bot's tools.": "Répond avec un modèle fourni par 全能 Bot et les outils de 全能 Bot.",
   "Answers through this CLI on your computer, with its own tools and sign-in.": "Répond via ce CLI sur votre ordinateur, avec ses propres outils et identifiants.",
   "Change what {name} runs on?": "Modifier le mode d’exécution de {name} ?",
   "Its own chat starts a new part with a handoff before the next turn.": "Sa discussion privée ouvrira une nouvelle partie avec passation avant le prochain tour.",
@@ -7272,7 +7272,7 @@ var FR = {
   "Current session": "Session actuelle",
   "This page could not be shown.": "Cette page n’a pas pu être affichée.",
   "Current": "Actuel",
-  "This key comes from outside 马克 Bot, such as an environment variable, and cannot be changed here.": "Cette clé provient de l’extérieur de 马克 Bot (comme une variable d’environnement) et ne peut pas être modifiée ici.",
+  "This key comes from outside 全能 Bot, such as an environment variable, and cannot be changed here.": "Cette clé provient de l’extérieur de 全能 Bot (comme une variable d’environnement) et ne peut pas être modifiée ici.",
   "and {count} more": "et {count} de plus",
   "Remove {name}? Bots on its models need another model.": "Supprimer {name} ? Les Bots qui utilisent ses modèles devront en choisir un autre.",
   "Remove provider": "Supprimer le fournisseur",
@@ -7338,7 +7338,7 @@ var FR = {
   "HTTP status": "Statut HTTP",
   "Request ID": "ID de requête",
   "Provider message": "Message du fournisseur",
-  "马克 Bot": "马克 Bot",
+  "全能 Bot": "全能 Bot",
   "Message {name}": "Message à {name}",
   "Message": "Message",
   "Press Enter to steer queued messages": "Appuyez sur Entrée pour envoyer immédiatement les messages en file d’attente",
@@ -7652,7 +7652,7 @@ var FR = {
   "No group chats yet.": "Aucune discussion de groupe pour le moment.",
   "A group chat lets several Bots work on one thing with you.": "Une discussion de groupe permet à plusieurs Bots de travailler ensemble avec vous sur un même sujet.",
   "Back to group chats": "Retour aux discussions de groupe",
-  "Mark Bot settings": "Paramètres de Mark Bot",
+  "全能 Bot settings": "Paramètres de 全能 Bot",
   "Settings pages": "Pages de paramètres",
   "Advanced settings": "Paramètres avancés",
   "Back to models": "Retour aux modèles",
@@ -7714,14 +7714,14 @@ var FR = {
   "{n} min": "{n} min",
   "{n} h": "{n} h",
   "{n} d": "{n} j",
-  "马克 Bot {version} is available": "马克 Bot {version} est disponible",
-  "Updating 马克 Bot…": "Mise à jour de 马克 Bot…",
-  "马克 Bot {version} is installed. Restart DSH to use it.": "马克 Bot {version} est installé. Redémarrez DSH pour l’utiliser.",
-  "马克 Bot {version} is installed.": "马克 Bot {version} est installé.",
-  "马克 Bot update": "Mise à jour de 马克 Bot",
-  "马克 Bot {version}": "马克 Bot {version}",
+  "全能 Bot {version} is available": "全能 Bot {version} est disponible",
+  "Updating 全能 Bot…": "Mise à jour de 全能 Bot…",
+  "全能 Bot {version} is installed. Restart DSH to use it.": "全能 Bot {version} est installé. Redémarrez DSH pour l’utiliser.",
+  "全能 Bot {version} is installed.": "全能 Bot {version} est installé.",
+  "全能 Bot update": "Mise à jour de 全能 Bot",
+  "全能 Bot {version}": "全能 Bot {version}",
   "Update installed": "Mise à jour installée",
-  "Restart DSH to start using 马克 Bot {version}.": "Redémarrez DSH pour commencer à utiliser 马克 Bot {version}.",
+  "Restart DSH to start using 全能 Bot {version}.": "Redémarrez DSH pour commencer à utiliser 全能 Bot {version}.",
   "You have {version}.": "Version actuelle : {version}.",
   "The update did not finish: {reason}": "La mise à jour n’a pas abouti : {reason}",
   "What's new": "Nouveautés",
@@ -7731,7 +7731,7 @@ var FR = {
   "DSH update": "Mise à jour de DSH",
   "DSH {version}": "DSH {version}",
   "Restart DSH to start using DSH {version}.": "Redémarrez DSH pour commencer à utiliser DSH {version}.",
-  "Update 马克 Bot {version} first.": "Mettez d’abord à jour 马克 Bot {version}.",
+  "Update 全能 Bot {version} first.": "Mettez d’abord à jour 全能 Bot {version}.",
   "Open updates": "Ouvrir les mises à jour",
   "Messages": "Messages",
   "Commands": "Commandes",
@@ -8164,7 +8164,7 @@ var FR = {
   "Compared with the day before": "Par rapport à la veille",
   "Compared with the {count} days before": "Par rapport aux {count} jours précédents",
   "{share}% of all usage from {span}": "{share} % de l’utilisation totale sur {span}",
-  "About 马克 Bot": "À propos de 马克 Bot",
+  "About 全能 Bot": "À propos de 全能 Bot",
   "Version {version}": "Version {version}",
   "Updates": "Mises à jour",
   "Check for updates": "Vérifier les mises à jour",
@@ -8198,7 +8198,7 @@ var FR = {
   "Recent errors": "Erreurs récentes",
   "Recent errors · {count}": "Erreurs récentes · {count}",
   "No errors recorded.": "Aucune erreur enregistrée.",
-  "Failed model calls and 马克 Bot problems show here, newest first.": "Les appels de modèle échoués et les problèmes de 马克 Bot s’affichent ici, du plus récent au plus ancien.",
+  "Failed model calls and 全能 Bot problems show here, newest first.": "Les appels de modèle échoués et les problèmes de 全能 Bot s’affichent ici, du plus récent au plus ancien.",
   "Model call": "Appel de modèle",
   "This window": "Cette fenêtre",
   "Error log": "Journal d’erreurs",
@@ -8496,14 +8496,14 @@ var FR = {
   "This side chat is no longer here.": "Cette discussion parallèle n’existe plus.",
   "This side question is no longer here.": "Cette question parallèle n’existe plus.",
   "This Bot has not called a model yet. Send a normal message first.": "Ce Bot n’a pas encore appelé de modèle. Envoyez d’abord un message normal.",
-  "Mark Bot restarted before this answer finished.": "Mark Bot a redémarré avant la fin de cette réponse.",
+  "全能 Bot restarted before this answer finished.": "全能 Bot a redémarré avant la fin de cette réponse.",
   "The model called a tool again after being told not to, so this aside was not answered.": "Le modèle a de nouveau appelé un outil alors qu’il lui était demandé de ne pas le faire ; cette question parallèle n’a donc pas reçu de réponse.",
   "The model wrote nothing.": "Le modèle n’a rien écrit.",
   "Nothing to ask": "Rien à demander",
   "Nothing to open": "Rien à ouvrir",
   "Nothing to cancel": "Rien à annuler",
   "Nothing to close": "Rien à fermer",
-  "马克 Bot is still loading this chat.": "马克 Bot charge encore cette discussion.",
+  "全能 Bot is still loading this chat.": "全能 Bot charge encore cette discussion.",
   "Computer use": "Contrôle de l’ordinateur",
   "Computer": "Ordinateur",
   "Control": "Contrôle",
@@ -8554,7 +8554,7 @@ var FR = {
 var HOST_ERRORS_FR = [
   [/^Could not reach the mail server at (.+)\. Check the server address\.$/, "Impossible de joindre le serveur de messagerie à l’adresse $1. Vérifiez l’adresse du serveur."],
   [/^Model (.+) is not available\. Available: (.*)$/, "Le modèle $1 n’est pas disponible. Disponibles : $2"],
-  [/^The API key for (.+) is set outside Mark Bot and cannot be changed here$/, "La clé API de $1 est définie hors de Mark Bot et ne peut pas être modifiée ici"],
+  [/^The API key for (.+) is set outside 全能 Bot and cannot be changed here$/, "La clé API de $1 est définie hors de 全能 Bot et ne peut pas être modifiée ici"],
   [/^(.+) takes no API key here$/, "$1 n’utilise pas de clé API ici"],
   [/^(.+) is already set up$/, "$1 est déjà configuré"],
   [/^DSH offers no provider (.+)$/, "DSH ne propose pas le fournisseur $1"],
@@ -9255,14 +9255,14 @@ var DE = {
   "Cannot reach the Server. Trying again…": "Server nicht erreichbar. Neuer Versuch…",
   "No phones yet": "Noch keine Telefone",
   "Off. Phones cannot reach this computer.": "Aus. Telefone können diesen Computer nicht erreichen.",
-  "On. Paired phones can use Mark Bot here.": "An. Gekoppelte Telefone können Mark Bot hier nutzen.",
+  "On. Paired phones can use 全能 Bot here.": "An. Gekoppelte Telefone können 全能 Bot hier nutzen.",
   "Pair a phone": "Telefon koppeln",
   "Paired on {date}": "Gekoppelt am {date}",
   "Phone": "Telefon",
   "Phone access": "Telefonzugriff",
   "Phone app": "Telefon-App",
   "Phones": "Telefone",
-  "Scan this code with the 马克 Bot app on your phone.": "Scanne diesen Code mit der 马克 Bot-App auf deinem Telefon.",
+  "Scan this code with the 全能 Bot app on your phone.": "Scanne diesen Code mit der 全能 Bot-App auf deinem Telefon.",
   "Server": "Server",
   "Show a QR code": "QR-Code anzeigen",
   "The Relay Server that passes encrypted messages between your phone and this computer. It cannot read them.": "Der Relay-Server, der verschlüsselte Nachrichten zwischen deinem Telefon und diesem Computer weiterleitet. Er kann sie nicht lesen.",
@@ -9471,7 +9471,7 @@ var DE = {
   "Classic Agent mode": "Klassischer Agent-Modus",
   "Bot mode": "Bot-Modus",
   "Switch": "Wechseln",
-  "Back to 马克 Bot": "Zurück zu 马克 Bot",
+  "Back to 全能 Bot": "Zurück zu 全能 Bot",
   "{model} is not available anymore. Pick another model for me.": "{model} ist nicht mehr verfügbar. Wähle bitte ein anderes Modell für mich aus.",
   "Hi, I'm {name}. I don't have a model yet. How do you want to set one up?": "Hallo, ich bin {name}. Ich habe noch kein Modell. Wie möchtest du eines einrichten?",
   "Hi, I'm {name}. Pick a model for me first. You can change it later in my details.": "Hallo, ich bin {name}. Wähle zuerst ein Modell für mich aus. Du kannst es später in meinen Details ändern.",
@@ -9489,12 +9489,12 @@ var DE = {
   "Add a provider": "Anbieter hinzufügen",
   "Needs an API key": "API-Schlüssel erforderlich",
   "Key set": "Schlüssel hinterlegt",
-  "Key set outside 马克 Bot": "Schlüssel außerhalb von 马克 Bot gesetzt",
+  "Key set outside 全能 Bot": "Schlüssel außerhalb von 全能 Bot gesetzt",
   "No models": "Keine Modelle",
   "{count} models": "{count} Modelle",
   // What a Bot runs on
   "Runs on": "Läuft auf",
-  "马克 Bot model": "马克 Bot-Modell",
+  "全能 Bot model": "全能 Bot-Modell",
   "Local agent": "Lokaler Agent",
   "CLI default": "CLI-Standard",
   "Signed in": "Angemeldet",
@@ -9502,7 +9502,7 @@ var DE = {
   "Sign-in unknown": "Anmeldestatus unbekannt",
   "Looking for agent CLIs…": "Suche nach Agent-CLIs…",
   "Reading models…": "Modelle werden geladen…",
-  "Answers with a model served by 马克 Bot, with 马克 Bot's tools.": "Antwortet mit einem Modell über 马克 Bot und nutzt die Werkzeuge von 马克 Bot.",
+  "Answers with a model served by 全能 Bot, with 全能 Bot's tools.": "Antwortet mit einem Modell über 全能 Bot und nutzt die Werkzeuge von 全能 Bot.",
   "Answers through this CLI on your computer, with its own tools and sign-in.": "Antwortet über diese CLI auf deinem Computer mit eigenen Werkzeugen und eigener Anmeldung.",
   "Change what {name} runs on?": "Ausführungsart von {name} ändern?",
   "Its own chat starts a new part with a handoff before the next turn.": "Vor der nächsten Antwort beginnt sein Einzelchat einen neuen Abschnitt mit Übergabe.",
@@ -9536,7 +9536,7 @@ var DE = {
   "Current session": "Aktuelle Sitzung",
   "This page could not be shown.": "Diese Seite konnte nicht angezeigt werden.",
   "Current": "Aktuell",
-  "This key comes from outside 马克 Bot, such as an environment variable, and cannot be changed here.": "Dieser Schlüssel stammt von außerhalb von 马克 Bot (z. B. aus einer Umgebungsvariable) und kann hier nicht geändert werden.",
+  "This key comes from outside 全能 Bot, such as an environment variable, and cannot be changed here.": "Dieser Schlüssel stammt von außerhalb von 全能 Bot (z. B. aus einer Umgebungsvariable) und kann hier nicht geändert werden.",
   "and {count} more": "und {count} weitere",
   "Remove {name}? Bots on its models need another model.": "{name} entfernen? Bots, die dessen Modelle nutzen, benötigen ein anderes Modell.",
   "Remove provider": "Anbieter entfernen",
@@ -9603,7 +9603,7 @@ var DE = {
   "HTTP status": "HTTP-Status",
   "Request ID": "Anfrage-ID",
   "Provider message": "Anbietermeldung",
-  "马克": "马克 Bot",
+  "全能": "全能 Bot",
   // Header
   "Message {name}": "Nachricht an {name}",
   Message: "Nachricht senden",
@@ -9930,7 +9930,7 @@ var DE = {
   "No group chats yet.": "Noch keine Gruppenchats.",
   "A group chat lets several Bots work on one thing with you.": "In einem Gruppenchat arbeiten mehrere Bots gemeinsam mit dir an einer Aufgabe.",
   "Back to group chats": "Zurück zu den Gruppenchats",
-  "Mark Bot settings": "Mark Bot-Einstellungen",
+  "全能 Bot settings": "全能 Bot-Einstellungen",
   "Settings pages": "Einstellungsseiten",
   "Advanced settings": "Erweiterte Einstellungen",
   "Back to models": "Zurück zu den Modellen",
@@ -9998,14 +9998,14 @@ var DE = {
   "{n} h": "{n} Std.",
   "{n} d": "{n} T.",
   // Plugin updates
-  "马克 {version} is available": "马克 Bot {version} ist verfügbar",
-  "Updating 马克…": "马克 Bot wird aktualisiert…",
-  "马克 Bot {version} is installed. Restart DSH to use it.": "马克 Bot {version} wurde installiert. Starte DSH neu, um es zu nutzen.",
-  "马克 {version} is installed.": "马克 Bot {version} ist installiert.",
-  "马克 Bot update": "马克 Bot-Update",
-  "马克 Bot {version}": "马克 Bot {version}",
+  "全能 {version} is available": "全能 Bot {version} ist verfügbar",
+  "Updating 全能…": "全能 Bot wird aktualisiert…",
+  "全能 Bot {version} is installed. Restart DSH to use it.": "全能 Bot {version} wurde installiert. Starte DSH neu, um es zu nutzen.",
+  "全能 {version} is installed.": "全能 Bot {version} ist installiert.",
+  "全能 Bot update": "全能 Bot-Update",
+  "全能 Bot {version}": "全能 Bot {version}",
   "Update installed": "Update installiert",
-  "Restart DSH to start using 马克 {version}.": "Starte DSH neu, um 马克 Bot {version} zu verwenden.",
+  "Restart DSH to start using 全能 {version}.": "Starte DSH neu, um 全能 Bot {version} zu verwenden.",
   "You have {version}.": "Installierte Version: {version}.",
   "The update did not finish: {reason}": "Das Update wurde nicht abgeschlossen: {reason}",
   "What's new": "Neuerungen",
@@ -10015,7 +10015,7 @@ var DE = {
   "DSH update": "DSH-Update",
   "DSH {version}": "DSH {version}",
   "Restart DSH to start using DSH {version}.": "Starte DSH neu, um DSH {version} zu verwenden.",
-  "Update 马克 {version} first.": "Aktualisiere zuerst 马克 Bot {version}.",
+  "Update 全能 {version} first.": "Aktualisiere zuerst 全能 Bot {version}.",
   "Open updates": "Updates öffnen",
   // Command palette
   Messages: "Nachrichten",
@@ -10461,7 +10461,7 @@ var DE = {
   "Compared with the {count} days before": "Im Vergleich zu den {count} Tagen davor",
   "{share}% of all usage from {span}": "{share}% der Gesamtnutzung vom {span}",
   // About
-  "About 马克 Bot": "Über 马克 Bot",
+  "About 全能 Bot": "Über 全能 Bot",
   "Version {version}": "Version {version}",
   Updates: "Updates",
   "Check for updates": "Nach Updates suchen",
@@ -10496,7 +10496,7 @@ var DE = {
   "Recent errors": "Letzte Fehler",
   "Recent errors · {count}": "Letzte Fehler · {count}",
   "No errors recorded.": "Keine Fehler protokolliert.",
-  "Failed model calls and 马克 problems show here, newest first.": "Fehlgeschlagene Modellaufrufe und Probleme mit 马克 Bot werden hier angezeigt, die neuesten zuerst.",
+  "Failed model calls and 全能 problems show here, newest first.": "Fehlgeschlagene Modellaufrufe und Probleme mit 全能 Bot werden hier angezeigt, die neuesten zuerst.",
   "Model call": "Modellaufruf",
   "This window": "Dieses Fenster",
   "Error log": "Fehlerprotokoll",
@@ -10798,14 +10798,14 @@ var DE = {
   "This side chat is no longer here.": "Dieser Nebenchat existiert nicht mehr.",
   "This side question is no longer here.": "Diese Nebenfrage existiert nicht mehr.",
   "This Bot has not called a model yet. Send a normal message first.": "Dieser Bot hat noch kein Modell aufgerufen. Sende zuerst eine normale Nachricht.",
-  "Mark Bot restarted before this answer finished.": "Mark Bot wurde neu gestartet, bevor diese Antwort abgeschlossen war.",
+  "全能 Bot restarted before this answer finished.": "全能 Bot wurde neu gestartet, bevor diese Antwort abgeschlossen war.",
   "The model called a tool again after being told not to, so this aside was not answered.": "Das Modell hat trotz Aufforderung erneut ein Werkzeug aufgerufen; daher wurde diese Nebenfrage nicht beantwortet.",
   "The model wrote nothing.": "Das Modell hat nichts geschrieben.",
   "Nothing to ask": "Nichts zu fragen",
   "Nothing to open": "Nichts zu öffnen",
   "Nothing to cancel": "Nichts abzubrechen",
   "Nothing to close": "Nichts zu schließen",
-  "马克 Bot is still loading this chat.": "马克 Bot lädt diesen Chat noch.",
+  "全能 Bot is still loading this chat.": "全能 Bot lädt diesen Chat noch.",
   // Computer use
   "Computer use": "Computersteuerung",
   "Computer": "Computer",
@@ -10857,7 +10857,7 @@ var DE = {
 var HOST_ERRORS_DE = [
   [/^Could not reach the mail server at (.+)\. Check the server address\.$/, "Mailserver unter $1 nicht erreichbar. Bitte prüfe die Serveradresse."],
   [/^Model (.+) is not available\. Available: (.*)$/, "Modell $1 ist nicht verfügbar. Verfügbar: $2"],
-  [/^The API key for (.+) is set outside Mark Bot and cannot be changed here$/, "Der API-Schlüssel für $1 wurde außerhalb von Mark Bot gesetzt und kann hier nicht geändert werden"],
+  [/^The API key for (.+) is set outside 全能 Bot and cannot be changed here$/, "Der API-Schlüssel für $1 wurde außerhalb von 全能 Bot gesetzt und kann hier nicht geändert werden"],
   [/^(.+) takes no API key here$/, "Für $1 kann hier kein API-Schlüssel hinterlegt werden"],
   [/^(.+) is already set up$/, "$1 ist bereits eingerichtet"],
   [/^DSH offers no provider (.+)$/, "DSH bietet keinen Anbieter $1 an"],
@@ -11562,7 +11562,7 @@ var ZH = {
   Guide: "引导",
   "Settings guide": "设置引导",
   Providers: "模型提供方",
-  "Pick a theme, accent color, and layout here. Replay this guide anytime in About 马克.": "在这里选主题、强调色和消息布局。随时可以在「关于 马克」里重看这次引导。",
+  "Pick a theme, accent color, and layout here. Replay this guide anytime in About 全能.": "在这里选主题、强调色和消息布局。随时可以在「关于 全能」里重看这次引导。",
   "Pick a theme for the whole team, on every device.": "挑一个主题，整个团队、每台设备都跟着变。",
   "Pick a preset color or click the last swatch for a custom color.": "选一个预设颜色，或点最后一个色块自定义。",
   "Switch time ranges here, or click the calendar to pick custom dates.": "在这里切换时间范围，或点日历自选起止日期。",
@@ -11808,7 +11808,7 @@ var ZH = {
   "Classic Agent mode": "经典 Agent 模式",
   "Bot mode": "Bot 模式",
   "Switch": "切换",
-  "Back to 马克": "返回 马克",
+  "Back to 全能": "返回 全能",
   "{model} is not available anymore. Pick another model for me.": "{model} 已经不可用了。给我换一个模型吧。",
   "Hi, I'm {name}. I don't have a model yet. How do you want to set one up?": "你好，我是 {name}。我还没有可用的模型。你想怎么配置？",
   "Hi, I'm {name}. Pick a model for me first. You can change it later in my details.": "你好，我是 {name}。先给我选一个模型吧，以后可以在我的详情里换。",
@@ -11826,12 +11826,12 @@ var ZH = {
   "Add a provider": "添加服务商",
   "Needs an API key": "需要 API key",
   "Key set": "已设置 key",
-  "Key set outside 马克": "key 在 马克 之外设置",
+  "Key set outside 全能": "key 在 全能 之外设置",
   "No models": "没有模型",
   "{count} models": "{count} 个模型",
   // What a Bot runs on
   "Runs on": "运行方式",
-  "马克 model": "马克 模型",
+  "全能 model": "全能 模型",
   "Local agent": "本地 Agent",
   "CLI default": "CLI 默认",
   "Signed in": "已登录",
@@ -11839,7 +11839,7 @@ var ZH = {
   "Sign-in unknown": "登录状态未知",
   "Looking for agent CLIs…": "正在查找 Agent CLI…",
   "Reading models…": "正在读取模型…",
-  "Answers with a model served by 马克, with 马克's tools.": "用 马克 里的模型回答，用 马克 的工具。",
+  "Answers with a model served by 全能, with 全能's tools.": "用 全能 里的模型回答，用 全能 的工具。",
   "Answers through this CLI on your computer, with its own tools and sign-in.": "通过这台电脑上的 CLI 回答，用它自己的工具和登录。",
   "Change what {name} runs on?": "更换 {name} 的运行方式？",
   "Its own chat starts a new part with a handoff before the next turn.": "下一轮开始前，它的私聊会开新的一段并做好交接。",
@@ -11873,7 +11873,7 @@ var ZH = {
   "Current session": "当前会话",
   "This page could not be shown.": "这个页面无法显示。",
   "Current": "当前",
-  "This key comes from outside 马克, such as an environment variable, and cannot be changed here.": "这个 key 来自 马克 之外（例如环境变量），这里改不了。",
+  "This key comes from outside 全能, such as an environment variable, and cannot be changed here.": "这个 key 来自 全能 之外（例如环境变量），这里改不了。",
   "and {count} more": "还有 {count} 个",
   "Remove {name}? Bots on its models need another model.": "删除 {name}？用它的模型的 Bot 要换一个模型。",
   "Remove provider": "删除服务商",
@@ -11940,7 +11940,7 @@ var ZH = {
   "HTTP status": "HTTP 状态码",
   "Request ID": "请求 ID",
   "Provider message": "原文",
-  "马克": "马克",
+  "全能": "全能",
   // Header
   "Message {name}": "给 {name} 发消息",
   Message: "发消息",
@@ -12286,7 +12286,7 @@ var ZH = {
   "No group chats yet.": "还没有群聊。",
   "A group chat lets several Bots work on one thing with you.": "在群聊里，几个 Bot 和你一起做一件事。",
   "Back to group chats": "返回群聊列表",
-  "马克 settings": "马克 设置",
+  "全能 settings": "全能 设置",
   "Settings pages": "设置页面",
   "Advanced settings": "高级设置",
   "Back to models": "返回模型",
@@ -12332,7 +12332,7 @@ var ZH = {
   // Phone
   Phone: "手机",
   "Off. Phones cannot reach this computer.": "已关闭。手机连不上这台电脑。",
-  "On. Paired phones can use 马克 here.": "已开启。配对过的手机可以用这台电脑上的马克。",
+  "On. Paired phones can use 全能 here.": "已开启。配对过的手机可以用这台电脑上的全能。",
   "Cannot reach the Server. Trying again…": "连不上服务器，正在重试…",
   "Phone access": "手机访问",
   "Beta": "测试版",
@@ -12341,7 +12341,7 @@ var ZH = {
   Server: "服务器",
   "The Relay Server that passes encrypted messages between your phone and this computer. It cannot read them.": "在手机和这台电脑之间转发加密消息的中转服务器。它读不到消息内容。",
   "Pair a phone": "配对手机",
-  "Scan this code with the 马克 Bot app on your phone.": "用手机上的 马克 Bot App 扫这个码。",
+  "Scan this code with the 全能 Bot app on your phone.": "用手机上的 全能 Bot App 扫这个码。",
   "The code works once. It stops working in {count} min.": "这个码只能用一次，{count} 分钟后失效。",
   "Show a QR code": "显示二维码",
   "Your phone scans it once. After that it connects by itself.": "手机扫一次就行，以后会自动连接。",
@@ -12374,14 +12374,14 @@ var ZH = {
   "{n} h": "{n} 小时",
   "{n} d": "{n} 天",
   // Plugin updates
-  "马克 {version} is available": "马克 {version} 可以更新",
-  "Updating 马克…": "正在更新 马克…",
-  "马克 {version} is installed. Restart DSH to use it.": "马克 {version} 已安装，重启 DSH 后生效",
-  "马克 {version} is installed.": "马克 {version} 已安装。",
-  "马克 update": "马克 更新",
-  "马克 {version}": "马克 {version}",
+  "全能 {version} is available": "全能 {version} 可以更新",
+  "Updating 全能…": "正在更新 全能…",
+  "全能 {version} is installed. Restart DSH to use it.": "全能 {version} 已安装，重启 DSH 后生效",
+  "全能 {version} is installed.": "全能 {version} 已安装。",
+  "全能 update": "全能 更新",
+  "全能 {version}": "全能 {version}",
   "Update installed": "更新已安装",
-  "Restart DSH to start using 马克 {version}.": "重启 DSH 后开始使用 马克 {version}。",
+  "Restart DSH to start using 全能 {version}.": "重启 DSH 后开始使用 全能 {version}。",
   "You have {version}.": "当前版本 {version}。",
   "The update did not finish: {reason}": "更新没有完成：{reason}",
   "What's new": "更新说明",
@@ -12391,7 +12391,7 @@ var ZH = {
   "DSH update": "DSH 更新",
   "DSH {version}": "DSH {version}",
   "Restart DSH to start using DSH {version}.": "重启 DSH 后开始使用 DSH {version}。",
-  "Update 马克 {version} first.": "先更新 马克 {version}。",
+  "Update 全能 {version} first.": "先更新 全能 {version}。",
   "Open updates": "打开更新",
   // Command palette
   Messages: "消息",
@@ -12838,7 +12838,7 @@ var ZH = {
   "Compared with the {count} days before": "与再往前 {count} 天相比",
   "{share}% of all usage from {span}": "占 {span} 全部用量的 {share}%",
   // About
-  "About 马克": "关于 马克",
+  "About 全能": "关于 全能",
   "Version {version}": "版本 {version}",
   Updates: "更新",
   "Check for updates": "检查更新",
@@ -12873,7 +12873,7 @@ var ZH = {
   "Recent errors": "最近的错误",
   "Recent errors · {count}": "最近的错误 · {count}",
   "No errors recorded.": "没有错误记录。",
-  "Failed model calls and 马克 problems show here, newest first.": "模型调用失败和 马克 的问题会显示在这里，最新的在前。",
+  "Failed model calls and 全能 problems show here, newest first.": "模型调用失败和 全能 的问题会显示在这里，最新的在前。",
   "Model call": "模型调用",
   "This window": "这个窗口",
   "Error log": "错误日志",
@@ -13137,7 +13137,7 @@ var ZH = {
 var HOST_ERRORS = [
   [/^Could not reach the mail server at (.+)\. Check the server address\.$/, "连不上邮件服务器 $1，请检查服务器地址。"],
   [/^Model (.+) is not available\. Available: (.*)$/, "模型 $1 不可用。可用的：$2"],
-  [/^The API key for (.+) is set outside 马克 and cannot be changed here$/, "$1 的 API key 是在马克 之外设置的，这里改不了"],
+  [/^The API key for (.+) is set outside 全能 and cannot be changed here$/, "$1 的 API key 是在全能 之外设置的，这里改不了"],
   [/^(.+) takes no API key here$/, "$1 不能在这里填 API key"],
   [/^(.+) is already set up$/, "$1 已经设置过了"],
   [/^DSH offers no provider (.+)$/, "DSH 没有服务商 $1"],
@@ -13240,14 +13240,14 @@ var HOST_ZH = {
   "This side chat is no longer here.": "这个侧边对话已经不在了。",
   "This side question is no longer here.": "这个侧边提问已经不在了。",
   "This Bot has not called a model yet. Send a normal message first.": "这个 Bot 还没有调用过模型，请先正常发一条消息。",
-  "马克 restarted before this answer finished.": "马克 在回答完成前重启了。",
+  "全能 restarted before this answer finished.": "全能 在回答完成前重启了。",
   "The model called a tool again after being told not to, so this aside was not answered.": "模型在被要求不要调用工具之后又调用了工具，所以这次没有回答。",
   "The model wrote nothing.": "模型没有写任何内容。",
   "Nothing to ask": "没有要问的内容",
   "Nothing to open": "没有要打开的内容",
   "Nothing to cancel": "没有要取消的内容",
   "Nothing to close": "没有要关闭的内容",
-  "马克 is still loading this chat.": "马克 还在加载这个对话。",
+  "全能 is still loading this chat.": "全能 还在加载这个对话。",
   // Computer use
   "Computer use": "电脑操控",
   "Computer": "电脑",
@@ -13595,8 +13595,8 @@ function failureLabel(code, message) {
 }
 var URL_LIMIT = 7e3;
 var WHAT_MAX = 2e3;
-var PASTE_NOTE = "马克 copied the diagnostics to the clipboard. Paste them here.";
-var REST_NOTE = "The recent errors do not fit in the link. 马克 copied the diagnostics to the clipboard: paste them below this line.";
+var PASTE_NOTE = "全能 copied the diagnostics to the clipboard. Paste them here.";
+var REST_NOTE = "The recent errors do not fit in the link. 全能 copied the diagnostics to the clipboard: paste them below this line.";
 function issueUrl(base, { what = "", diagnostics }) {
   const text = what.trim().slice(0, WHAT_MAX);
   const title = text.split("\n")[0].slice(0, 80);
@@ -14212,7 +14212,7 @@ function teamActions({ call: call2, after, partFor, roster, ui: ui2, live, cards
       ui2.set((state) => ({ ...state, details: id, view: "details", renaming: true, tab: null, panelYield: yieldTo(state, "details") }));
     },
     openSettings,
-    // Mark Bot's own Models page: the providers DSH serves, their keys and models.
+    // 全能 Bot's own Models page: the providers DSH serves, their keys and models.
     openModels: () => openSettings("models"),
     closeSettings: () => {
       if (locked()) return;
@@ -14859,7 +14859,7 @@ function runStatsOf(values) {
 var FAMILY_CSS = '/* 候选 B「豆眼」家族 family.css · 独立候选（FISH-SQUAREFACE-20261116-03）\n   尚未适配原接口（角色ID、mark.js 状态驱动、styles.js），未安装。\n   状态规则逐字沿用主管原包 states.css（6d4d98ca…），另加 12 槽位颜色变量和 fin/light 填充类。\n   接口：class="ds-char" data-slot="<槽位>" data-state="idle|thinking|searching|working|sending|orbit|waiting|alert|done"；≤32px 加 ds-sm；深色底 .ds-on-dark；\n   减少动态：系统 prefers-reduced-motion 或 .ds-reduced-motion / data-motion="reduce" 时 0 个动画。 */\n.ds-char{--ds-mark:#5F7782;--ds-cut:#FFFFFF;display:inline-block;overflow:visible}\n.ds-on-dark .ds-char,.ds-char.ds-on-dark{--ds-mark:#B9C8CE;--ds-cut:#14181D}\n.ds-char[data-slot="supervisor"]{--c-body:#4FA9C9;--c-deep:#2E7FA0;--c-belly:#F4FAFC}\n.ds-char[data-slot="recorder"]{--c-body:#C7899A;--c-deep:#976B78;--c-fin:#D8ACB8;--c-light:#E0BEC7;--c-belly:#F9F3F5}\n.ds-char[data-slot="research"]{--c-body:#8C84C2;--c-deep:#6C6795;--c-fin:#AFA9D4;--c-light:#C0BBDD;--c-belly:#F4F3F9}\n.ds-char[data-slot="coder"]{--c-body:#93709A;--c-deep:#715978;--c-fin:#B39BB8;--c-light:#C4B0C7;--c-belly:#F4F1F5}\n.ds-char[data-slot="design"]{--c-body:#D29256;--c-deep:#9E7147;--c-fin:#E0B389;--c-light:#E6C3A2;--c-belly:#FBF4EE}\n.ds-char[data-slot="video"]{--c-body:#6A78C8;--c-deep:#545F9A;--c-fin:#97A1D9;--c-light:#ADB5E1;--c-belly:#F0F2FA}\n.ds-char[data-slot="data"]{--c-body:#C2A043;--c-deep:#937B3A;--c-fin:#D4BD7B;--c-light:#DDCB98;--c-belly:#F9F6EC}\n.ds-char[data-slot="store-ops"]{--c-body:#C9665E;--c-deep:#98524D;--c-fin:#D9948E;--c-light:#E1ABA6;--c-belly:#FAF0EF}\n.ds-char[data-slot="channel"]{--c-body:#4C9C85;--c-deep:#3E7869;--c-fin:#82BAAA;--c-light:#9DC9BC;--c-belly:#EDF5F3}\n.ds-char[data-slot="tool-connector"]{--c-body:#7A8EA3;--c-deep:#5F6E7F;--c-fin:#A2B0BF;--c-light:#B6C1CC;--c-belly:#F2F4F6}\n.ds-char[data-slot="reviewer"]{--c-body:#84A469;--c-deep:#667E55;--c-fin:#A9BF96;--c-light:#BBCDAD;--c-belly:#F3F6F0}\n.ds-char[data-slot="generic"]{--c-body:#6AA6A2;--c-deep:#54807E;--c-fin:#97C1BE;--c-light:#ADCECC;--c-belly:#F0F6F6}\n.ds-char .c-fill-fin{fill:var(--c-fin)}.ds-char .c-stroke-fin{stroke:var(--c-fin)}.ds-char .c-fill-light{fill:var(--c-light)}.ds-char .c-stroke-light{stroke:var(--c-light)}.ds-char .c-stroke-body{stroke:var(--c-body)}.ds-char .c-stroke-deep{stroke:var(--c-deep)}\n.ds-char.ds-sm .c-detail{display:none}.ds-char.ds-sm .c-fill-fin{fill:var(--c-deep)}.ds-char.ds-sm .c-stroke-fin{stroke:var(--c-deep)}\n.ds-char *{transform-box:view-box}\n.ds-char .c-fill-body{fill:var(--c-body)}.ds-char .c-fill-deep{fill:var(--c-deep)}.ds-char .c-fill-belly{fill:var(--c-belly)}\n.ds-char .c-badge-bg{stroke:var(--ds-cut)}.ds-char .c-speed-line,.ds-char .c-orbit-ring{stroke:var(--ds-mark)}\n.ds-char .acc{opacity:0}.ds-char .c-lid{transform:scaleY(0)}.ds-char .c-happy{opacity:0}.ds-char .c-glyph-sm{display:none}\n.ds-char .c-brows{opacity:0}.ds-char .c-mouth{opacity:0}.ds-char .c-mouth-smile{opacity:1}\n\n/* ds-sm（≤32px） */\n.ds-char.ds-sm .c-badge-wrap{transform:scale(1.4)}\n.ds-char.ds-sm .c-glyph-lg{display:none}.ds-char.ds-sm .c-glyph-sm{display:inline}\n.ds-char.ds-sm .c-brows,.ds-char.ds-sm .c-glint-2{display:none}\n.ds-char.ds-sm .c-speed-line{stroke-width:6}.ds-char.ds-sm .c-orbit-ring{stroke-width:4;opacity:.85}\n.ds-char.ds-sm .c-bubbles{transform:scale(1.15);transform-origin:84px 16px}\n.ds-char.ds-sm .c-mouth{stroke-width:3.4}\n\n/* 静态姿态 + 表情（减少动态时保留） */\n.ds-char[data-state=thinking] .c-badge-think{opacity:1}\n.ds-char[data-state=thinking] .c-pupil{transform:translate(1.8px,-3px)}\n.ds-char[data-state=thinking] .c-figure{transform:rotate(-3deg)}\n.ds-char[data-state=thinking] .c-brows{opacity:1}.ds-char[data-state=thinking] .c-brow{transform:translateY(-2px) rotate(-8deg)}\n.ds-char[data-state=thinking] .c-mouth-smile{opacity:0}.ds-char[data-state=thinking] .c-mouth-hmm{opacity:1}\n.ds-char[data-state=searching] .c-badge-search{opacity:1}\n.ds-char[data-state=searching] .c-pupil{transform:translate(2.6px,0)}\n.ds-char[data-state=searching] .c-brows{opacity:1}.ds-char[data-state=searching] .c-brow{transform:translateY(-1px)}\n.ds-char[data-state=working] .c-speed{opacity:1}\n.ds-char[data-state=working] .c-limb{transform:rotate(calc(var(--amp,12deg) * var(--dir,1)))}\n.ds-char[data-state=working] .c-pupil{transform:translate(1.4px,1.6px)}\n.ds-char[data-state=working] .c-lid{transform:scaleY(.18)}\n.ds-char[data-state=working] .c-brows{opacity:1}.ds-char[data-state=working] .c-brow{transform:translateY(2.4px) rotate(7deg)}\n.ds-char[data-state=working] .c-mouth-smile{opacity:0}.ds-char[data-state=working] .c-mouth-flat{opacity:1}\n.ds-char[data-state=sending] .c-bubbles{opacity:1}\n.ds-char[data-state=sending] .c-figure{transform:translateX(2px) rotate(-3deg)}\n.ds-char[data-state=sending] .c-pupil{transform:translate(2.4px,-2.2px)}\n.ds-char[data-state=orbit] .c-orbit{opacity:1}\n.ds-char[data-state=orbit] .c-orbit-spin{transform:rotate(-40deg)}\n.ds-char[data-state=orbit] .c-pupil{transform:translate(2px,.8px)}\n.ds-char[data-state=waiting] .c-lid{transform:scaleY(.5)}\n.ds-char[data-state=waiting] .c-pupil{transform:translate(0,2px)}\n.ds-char[data-state=waiting] .c-limb{transform:rotate(calc(var(--amp,12deg) * var(--dir,1) * -0.25))}\n.ds-char[data-state=waiting] .c-mouth-smile{opacity:0}.ds-char[data-state=waiting] .c-mouth-flat{opacity:1}\n.ds-char[data-state=alert] .c-badge-alert{opacity:1}\n.ds-char[data-state=alert] .c-pupil{transform:scale(.82)}\n.ds-char[data-state=alert] .c-brows{opacity:1}.ds-char[data-state=alert] .c-brow{transform:translateY(-3.4px)}\n.ds-char[data-state=alert] .c-mouth-smile{opacity:0}.ds-char[data-state=alert] .c-mouth-o{opacity:1}\n.ds-char[data-state=alert] .c-limb-c{transform:rotate(-12deg)}\n.ds-char[data-state=done] .c-badge-done{opacity:1}\n.ds-char[data-state=done] .c-eye-open{opacity:0}.ds-char[data-state=done] .c-happy{opacity:1}\n.ds-char[data-state=done] .c-mouth-smile{opacity:0}.ds-char[data-state=done] .c-mouth-grin{opacity:1}\n\n/* 关键帧 */\n@keyframes ds-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.022,1.03)}}\n@keyframes ds-blink{0%,94%,100%{transform:scaleY(0)}96.5%{transform:scaleY(1)}}\n@keyframes ds-blink-half{0%,95%,100%{transform:scaleY(.5)}97.5%{transform:scaleY(1)}}\n@keyframes ds-sway{0%,100%{transform:rotate(calc(var(--amp,12deg) * var(--dir,1) * -0.28))}50%{transform:rotate(calc(var(--amp,12deg) * var(--dir,1) * 0.28))}}\n@keyframes ds-beat{0%,100%{transform:rotate(calc(var(--amp,12deg) * var(--dir,1) * -1))}50%{transform:rotate(calc(var(--amp,12deg) * var(--dir,1)))}}\n@keyframes ds-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.6px)}}\n@keyframes ds-ponder{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(-.5deg)}}\n@keyframes ds-look-up{0%,100%{transform:translate(1.8px,-3px)}50%{transform:translate(-.6px,-3.2px)}}\n@keyframes ds-brow-think{0%,100%{transform:translateY(-2px) rotate(-8deg)}50%{transform:translateY(-1px) rotate(-4deg)}}\n@keyframes ds-think-dot{0%,100%{opacity:.35}35%{opacity:1}}\n@keyframes ds-scan{0%,100%{transform:translate(-2.4px,0)}50%{transform:translate(2.8px,0)}}\n@keyframes ds-sweep{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}\n@keyframes ds-speed{0%{opacity:0;transform:translateX(3px)}40%{opacity:1}100%{opacity:0;transform:translateX(-4px)}}\n@keyframes ds-dash{0%,100%{transform:translateX(0) rotate(-1deg)}40%{transform:translateX(3px) rotate(-4deg)}}\n@keyframes ds-rise{0%{opacity:0;transform:translate(-5px,7px) scale(.55)}30%{opacity:1}80%{opacity:1;transform:translate(0,0) scale(1)}100%{opacity:0;transform:translate(1px,-2px) scale(1)}}\n@keyframes ds-spin{from{transform:rotate(-40deg)}to{transform:rotate(320deg)}}\n@keyframes ds-drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.2px)}}\n@keyframes ds-ping{0%{opacity:.9;transform:scale(1)}70%,100%{opacity:0;transform:scale(1.8)}}\n@keyframes ds-pop{0%{transform:scale(0)}60%{transform:scale(1.18)}100%{transform:scale(1)}}\n@keyframes ds-hop{0%{transform:translateY(0)}35%{transform:translateY(-4px) rotate(-3deg)}70%{transform:translateY(.8px)}100%{transform:translateY(0)}}\n@keyframes ds-fade-in{from{opacity:0}to{opacity:1}}\n.ds-char[data-state=idle] .c-body{animation:ds-breathe 4s ease-in-out infinite}\n.ds-char[data-state=idle] .c-lid{animation:ds-blink 6s linear infinite}\n.ds-char[data-state=idle] .c-limb{animation:ds-sway 4s ease-in-out infinite}\n.ds-char[data-state=thinking] .c-figure{animation:ds-ponder 3s ease-in-out infinite}\n.ds-char[data-state=thinking] .c-pupil{animation:ds-look-up 3s ease-in-out infinite}\n.ds-char[data-state=thinking] .c-brow{animation:ds-brow-think 3s ease-in-out infinite}\n.ds-char[data-state=thinking] .c-think-dot{animation:ds-think-dot 1.5s ease-in-out infinite}\n.ds-char[data-state=thinking] .c-think-dot-2{animation-delay:.25s}.ds-char[data-state=thinking] .c-think-dot-3{animation-delay:.5s}\n.ds-char[data-state=thinking] .c-lid{animation:ds-blink 5s linear infinite}\n.ds-char[data-state=searching] .c-pupil{animation:ds-scan 2.4s ease-in-out infinite}\n.ds-char[data-state=searching] .c-glass{animation:ds-sweep 2.4s ease-in-out infinite}\n.ds-char[data-state=searching] .c-limb{animation:ds-sway 2.4s ease-in-out infinite}\n.ds-char[data-state=working] .c-limb{animation:ds-beat .6s ease-in-out infinite}\n.ds-char[data-state=working] .c-figure{animation:ds-bob .6s ease-in-out infinite}\n.ds-char[data-state=working] .c-speed-line{animation:ds-speed .6s linear infinite}\n.ds-char[data-state=working] .c-speed-line+.c-speed-line{animation-delay:.3s}\n.ds-char[data-state=sending] .c-figure{animation:ds-dash 1.6s cubic-bezier(.3,0,.3,1) infinite}\n.ds-char[data-state=sending] .c-bubble{animation:ds-rise 1.6s ease-out infinite}\n.ds-char[data-state=sending] .c-bubble-2{animation-delay:.4s}.ds-char[data-state=sending] .c-bubble-3{animation-delay:.8s}\n.ds-char[data-state=sending] .c-limb{animation:ds-beat 1.6s ease-in-out infinite}\n.ds-char[data-state=orbit] .c-orbit-spin{animation:ds-spin 3.2s linear infinite}\n.ds-char[data-state=orbit] .c-figure{animation:ds-drift 3.2s ease-in-out infinite}\n.ds-char[data-state=orbit] .c-lid{animation:ds-blink 6s linear infinite}\n.ds-char[data-state=waiting] .c-lid{animation:ds-blink-half 9s linear infinite}\n.ds-char[data-state=alert] .c-badge{animation:ds-pop .35s ease-out 1 both}\n.ds-char[data-state=alert] .c-ping{animation:ds-ping 2.4s ease-out infinite}\n.ds-char[data-state=done] .c-figure{animation:ds-hop .7s cubic-bezier(.3,.7,.4,1) 1 both}\n.ds-char[data-state=done] .c-badge{animation:ds-pop .45s .15s cubic-bezier(.3,.7,.4,1.3) 1 both}\n.ds-char[data-state=done] .c-happy,.ds-char[data-state=done] .c-mouth-grin{animation:ds-fade-in .2s ease-out 1 both}\n\n/* 减少动态：完全静止 */\n@media (prefers-reduced-motion: reduce){.ds-char,.ds-char *{animation:none!important;transition:none!important}}\n.ds-reduced-motion .ds-char,.ds-reduced-motion .ds-char *,[data-motion=reduce] .ds-char,[data-motion=reduce] .ds-char *,\n.ds-char[data-motion=reduce] *,.ds-char.ds-reduced-motion *{animation:none!important;transition:none!important}\n\n.bt-mark:not([data-live]) > .ds-char *,body[data-bt-motion="quiet"] .ds-char *{animation:none!important}\n.bt-mark[data-family] > .ds-char{width:100%;height:100%}\n.dark .ds-char,[data-theme="dark"] .ds-char{--ds-mark:#B9C8CE;--ds-cut:#14181D}\n';
 
 // src/client/webfish-styles.js
-var WEBFISH_CSS = `/* MARK WEBFISH FAMILY · design-only adapter CSS. Namespace: .bt-mark.ywf-mark > svg.ds-char.ywf-char
+var WEBFISH_CSS = `/* 全能 WEBFISH FAMILY · design-only adapter CSS. Namespace: .bt-mark.ywf-mark > svg.ds-char.ywf-char
    Default STATIC. Live only data-live="live"; quiet/off/missing/unknown never animate.
    State rendering follows inner data-state. Integration MUST synchronize outer data-state and inner data-state.
    No production mapping, gaze or poke handlers included. */
@@ -15742,7 +15742,7 @@ html[data-windows-titlebar]:not([data-fullscreen]) :is(.bt-pane,.bt-panel)::befo
 .bt-fold{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin-top:4px;white-space:normal}
 .bt-fold-code{position:relative}
 .bt-fold-code>.bt-tool{position:absolute;right:6px;bottom:6px}
-/* The part of a cut code block the preview keeps, drawn by Mark Bot so the host's
+/* The part of a cut code block the preview keeps, drawn by 全能 Bot so the host's
    Markdown draws no copy control of its own for it. */
 .bt-fold-code>.bt-fold-pre{margin:0;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,currentColor 6%,transparent);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:20px;overflow-x:auto}
 .bt-fold-code>*+.bt-fold-pre{margin-top:6px}
@@ -15885,7 +15885,7 @@ body[data-ds-dark-theme] .bt-scrim{background:rgba(0,0,0,.5)}
 /* A DSH page opens on its own title, which the dialog head already shows. */
 .bt-dsh-section>[data-slot]>*>h2:first-child,.bt-dsh-section>[data-slot]>*>:first-child>h2:first-child{display:none}
 .bt-dsh-item{min-width:0}
-/* DSH's General rows draw their own row inside Mark Bot's card: the card's inset and
+/* DSH's General rows draw their own row inside 全能 Bot's card: the card's inset and
    rules apply, an empty row takes no line, and Appearance is already the section title. */
 .bt-dsh-item>[data-slot]>*{padding-left:12px;padding-right:12px;border-bottom-width:0}
 .bt-dsh-item>[data-slot]>.bt-set-row{padding:10px 12px}
@@ -16422,7 +16422,7 @@ body[data-ds-dark-theme] .bt-theme-chip i{background:var(--da)}
   .bt-input,.bt-bs-input,.bt-browser-address input,.bt-folder-input,.bt-secret-input,.bt-q-input,.bt-to input,.bt-palette-head input,.bt-mem-input{font-size:16px}
 }
 
-/* MARK family picker — own namespace, appended only. */
+/* 全能 family picker — own namespace, appended only. */
 .bt-families{display:flex;flex-direction:column;gap:8px}
 .bt-families-row{display:flex;gap:8px}
 .bt-fam-ring{display:inline-flex;border-radius:12px}
@@ -16468,7 +16468,7 @@ body[data-bt-layout=flat] .bt-think{max-width:calc(var(--bt-flat-w) * 100%)}
 /* A turn's process seat is a flow child of its own, not a flowItem: a seat whose
    member cells all emptied themselves (a hidden exchange turn, a turn whose
    calls draw nothing) still kept its margin, stacking a blank band per hidden
-   call. Only the slot a Mark Bot cell marked counts, so a seat another renderer
+   call. Only the slot a 全能 Bot cell marked counts, so a seat another renderer
    fills — even with plain text and no element child — is never taken for empty. */
 [data-step-process]:has(> [data-step-process-body] [data-slot="conversation.chat.node"][data-bt-emptied]):not(:has(> [data-step-process-body] [data-slot="conversation.chat.node"]:not([data-bt-emptied]))){display:none!important}
 [class*="_header"]:has(.bt-head){border-bottom-color:transparent!important;box-shadow:none!important}
@@ -16885,7 +16885,7 @@ var ROLE_SLOTS = [
   // 2026-11-18 补「审核」
   [/研究|调研|research/i, "research"],
   [/开发|工程|执行|编码|coder|engineer/i, "coder"],
-  // 2026-11-18 22:5x 补 '编码'（马克批准）
+  // 2026-11-18 22:5x 补 '编码'（全能批准）
   [/数据|data/i, "data"],
   [/设计|design/i, "design"],
   [/渠道|联络|channel|liaison/i, "channel"],
@@ -22540,7 +22540,7 @@ function CliList({ agents, known, scanning, refresh, selected, onPick, actions }
 var RunModeSwitch = ({ mode, setMode }) => (0, import_react20.createElement)(
   Segmented,
   { label: t("Runs on"), value: mode },
-  (0, import_react20.createElement)("button", { type: "button", "aria-pressed": mode === "model", onClick: () => setMode("model") }, t("马克 Bot model")),
+  (0, import_react20.createElement)("button", { type: "button", "aria-pressed": mode === "model", onClick: () => setMode("model") }, t("全能 Bot model")),
   (0, import_react20.createElement)("button", { type: "button", "aria-pressed": mode === "local", onClick: () => setMode("local") }, t("Local agent"))
 );
 var ReadingModels = () => (0, import_react20.createElement)(
@@ -22580,8 +22580,8 @@ function RunModeCard({ bot, roster, actions, run: run2, Card: Card3 }) {
       (0, import_react20.createElement)(
         "span",
         { className: "bt-set-copy" },
-        (0, import_react20.createElement)("span", { className: "bt-bs-label" }, bot.engine === void 0 ? t("马克 Bot model") : engineName, bot.engine === void 0 ? null : (0, import_react20.createElement)(AgentBadge, { engine: bot.engine })),
-        (0, import_react20.createElement)("span", { className: "bt-set-hint" }, bot.engine === void 0 ? t("Answers with a model served by 马克 Bot, with 马克 Bot's tools.") : t("Answers through this CLI on your computer, with its own tools and sign-in."))
+        (0, import_react20.createElement)("span", { className: "bt-bs-label" }, bot.engine === void 0 ? t("全能 Bot model") : engineName, bot.engine === void 0 ? null : (0, import_react20.createElement)(AgentBadge, { engine: bot.engine })),
+        (0, import_react20.createElement)("span", { className: "bt-set-hint" }, bot.engine === void 0 ? t("Answers with a model served by 全能 Bot, with 全能 Bot's tools.") : t("Answers through this CLI on your computer, with its own tools and sign-in."))
       ),
       (0, import_react20.createElement)("button", { type: "button", className: "bt-soft bt-soft-sm", "aria-expanded": open, onClick: () => open ? setOpen(false) : start() }, open ? t("Cancel") : t("Change"))
     ),
@@ -28847,10 +28847,10 @@ function UpdateButton({ useUpdate, actions }) {
     setDshError("");
     void actions.installDshUpdate().catch((failure) => setDshError(hostText(failure?.message ?? String(failure))));
   };
-  const label = phase === "installing" ? t("Updating 马克 Bot…") : dshPhase === "installing" ? t("Updating DSH…") : phase === "installed" ? t("马克 Bot {version} is installed. Restart DSH to use it.", { version: update.installed ?? update.latest }) : phase === "updated" ? t("马克 Bot {version} is installed.", { version: update.installed ?? update.latest }) : dshPhase === "installed" ? t("Restart DSH to start using DSH {version}.", { version: dsh.installed ?? dsh.verified }) : update?.available ? t("马克 Bot {version} is available", { version: update.latest }) : t("DSH {version} is available", { version: dsh?.verified });
+  const label = phase === "installing" ? t("Updating 全能 Bot…") : dshPhase === "installing" ? t("Updating DSH…") : phase === "installed" ? t("全能 Bot {version} is installed. Restart DSH to use it.", { version: update.installed ?? update.latest }) : phase === "updated" ? t("全能 Bot {version} is installed.", { version: update.installed ?? update.latest }) : dshPhase === "installed" ? t("Restart DSH to start using DSH {version}.", { version: dsh.installed ?? dsh.verified }) : update?.available ? t("全能 Bot {version} is available", { version: update.latest }) : t("DSH {version} is available", { version: dsh?.verified });
   const message = error || (phase === "failed" ? update.error : "");
   const dshMessage = dshError || (dshPhase === "failed" ? dsh?.error : "");
-  const dshText = dshPhase === "installed" ? t("Restart DSH to start using DSH {version}.", { version: dsh.installed ?? dsh.verified }) : dsh?.available === false && dsh?.blockedBy ? t("Update 马克 Bot {version} first.", { version: dsh.blockedBy }) : t("You have {version}.", { version: dsh?.current });
+  const dshText = dshPhase === "installed" ? t("Restart DSH to start using DSH {version}.", { version: dsh.installed ?? dsh.verified }) : dsh?.available === false && dsh?.blockedBy ? t("Update 全能 Bot {version} first.", { version: dsh.blockedBy }) : t("You have {version}.", { version: dsh?.current });
   return (0, import_react34.createElement)(
     import_react34.Fragment,
     null,
@@ -28867,12 +28867,12 @@ function UpdateButton({ useUpdate, actions }) {
     }, (0, import_react34.createElement)(CloudDownloadIcon, { done: phase === "installed" || phase === "updated" }), phase === "failed" || dshPhase === "failed" ? (0, import_react34.createElement)("span", { className: "bt-update-dot", "aria-hidden": true }) : null),
     shown && box ? (0, import_react_dom5.createPortal)((0, import_react34.createElement)(
       "div",
-      { className: "bt-update-pop", role: "dialog", "aria-label": update?.available || phase !== "idle" ? t("马克 Bot update") : t("DSH update"), style: box, "data-leaving": leaving || void 0 },
+      { className: "bt-update-pop", role: "dialog", "aria-label": update?.available || phase !== "idle" ? t("全能 Bot update") : t("DSH update"), style: box, "data-leaving": leaving || void 0 },
       update?.available || phase !== "idle" ? (0, import_react34.createElement)(
         import_react34.Fragment,
         null,
-        (0, import_react34.createElement)("div", { className: "bt-update-title" }, phase === "installed" || phase === "updated" ? t("Update installed") : t("马克 Bot {version}", { version: update.latest })),
-        (0, import_react34.createElement)("div", { className: "bt-update-text" }, phase === "installed" ? t("Restart DSH to start using 马克 Bot {version}.", { version: update.installed ?? update.latest }) : phase === "updated" ? t("马克 Bot {version} is installed.", { version: update.installed ?? update.latest }) : t("You have {version}.", { version: update.current })),
+        (0, import_react34.createElement)("div", { className: "bt-update-title" }, phase === "installed" || phase === "updated" ? t("Update installed") : t("全能 Bot {version}", { version: update.latest })),
+        (0, import_react34.createElement)("div", { className: "bt-update-text" }, phase === "installed" ? t("Restart DSH to start using 全能 Bot {version}.", { version: update.installed ?? update.latest }) : phase === "updated" ? t("全能 Bot {version} is installed.", { version: update.installed ?? update.latest }) : t("You have {version}.", { version: update.current })),
         message ? (0, import_react34.createElement)("div", { className: "bt-update-error", role: "alert" }, t("The update did not finish: {reason}", { reason: message })) : null,
         (0, import_react34.createElement)(
           "div",
@@ -29206,7 +29206,7 @@ function BotReturn({ wide, useSurface, useRoster, actions }) {
   const ready = useRoster((value) => value.ready);
   useReportReady(mode === "agent" && ready);
   if (mode !== "agent") return null;
-  const label = t("Back to 马克 Bot");
+  const label = t("Back to 全能 Bot");
   return (0, import_react34.createElement)(
     "button",
     { type: "button", className: "bt-return", "aria-label": label, title: label, onClick: () => actions.setSurface("bot") },
@@ -29231,7 +29231,7 @@ function BrandMark({ size = 24 }) {
   return (0, import_react34.createElement)("span", { className: "bt-brand-whale" }, (0, import_react34.createElement)(BotMark, { bot: BRAND_LOOK, size }));
 }
 function BrandName() {
-  return (0, import_react34.createElement)("span", { style: { fontWeight: 600, fontSize: 14 } }, t("马克 Bot"));
+  return (0, import_react34.createElement)("span", { style: { fontWeight: 600, fontSize: 14 } }, t("全能 Bot"));
 }
 var SIDEBAR_CSS = `
 .bt-confirm{width:260px;max-width:72vw;padding:10px 12px 12px;display:flex;flex-direction:column;gap:10px}
@@ -29254,7 +29254,7 @@ var SIDEBAR_CSS = `
 [class*="_footArea"]:has(.bt-foot-account)>[class*="_settingsArea"]{grid-column:3}
 [class*="_footArea"]:has(.bt-foot-account)>[class*="_settingsArea"] button[class*="_trigger"] [class*="_label"]{display:none!important}
 
-/* The update cloud springs in when a newer Mark Bot shows up; its arrow drops in a
+/* The update cloud springs in when a newer 全能 Bot shows up; its arrow drops in a
    loop while the install runs. */
 .bt-round.bt-update{position:relative;color:var(--bt-accent,#4D6BFE);animation:bt-update-in ${SPRING_SHAPE.duration}ms ${SPRING_SHAPE.easing}}
 .bt-round.bt-update svg{width:17px;height:17px}
@@ -32862,7 +32862,7 @@ var QUIET = 4;
 function statusText3(phone) {
   if (phone.error) return phone.error;
   if (!phone.on) return t("Off. Phones cannot reach this computer.");
-  if (phone.status === "online") return t("On. Paired phones can use Mark Bot here.");
+  if (phone.status === "online") return t("On. Paired phones can use 全能 Bot here.");
   if (phone.status === "offline") return t("Cannot reach the Server. Trying again…");
   return t("Connecting…");
 }
@@ -32949,7 +32949,7 @@ function PhonePage({ roster, actions, Section: Section2, Row: Row4 }) {
       (0, import_react41.createElement)(
         "div",
         { className: "bt-phone-pair-copy" },
-        (0, import_react41.createElement)("span", null, t("Scan this code with the 马克 Bot app on your phone.")),
+        (0, import_react41.createElement)("span", null, t("Scan this code with the 全能 Bot app on your phone.")),
         (0, import_react41.createElement)("span", { className: "bt-set-hint" }, t("The code works once. It stops working in {count} min.", { count: minutesLeft(phone.pairing.expiresAt) })),
         (0, import_react41.createElement)("div", null, (0, import_react41.createElement)("button", { type: "button", className: "bt-soft bt-soft-sm", disabled: busy, onClick: () => void run2(actions.phonePairCancel()) }, t("Cancel")))
       )
@@ -33711,7 +33711,7 @@ function entrySummary(entry) {
   if (entry.source === "turn") return failureLabel(entry.code, entry.text);
   return entry.text;
 }
-var SOURCES = { turn: "Model call", host: "马克", api: "马克", browser: "This window" };
+var SOURCES = { turn: "Model call", host: "全能", api: "全能", browser: "This window" };
 function FeedbackPage({ actions, run: run2, Section: Section2, Row: Row4 }) {
   const [report, setReport] = (0, import_react44.useState)(null);
   const [preview, setPreview] = (0, import_react44.useState)(false);
@@ -33754,7 +33754,7 @@ function FeedbackPage({ actions, run: run2, Section: Section2, Row: Row4 }) {
     (0, import_react44.createElement)(
       Section2,
       { key: "errors", title: report ? t("Recent errors · {count}", { count: total }) : t("Recent errors") },
-      shown.length === 0 ? (0, import_react44.createElement)(Row4, { label: t("No errors recorded."), hint: t("Failed model calls and 马克 problems show here, newest first.") }) : shown.map((entry, index) => (0, import_react44.createElement)(
+      shown.length === 0 ? (0, import_react44.createElement)(Row4, { label: t("No errors recorded."), hint: t("Failed model calls and 全能 problems show here, newest first.") }) : shown.map((entry, index) => (0, import_react44.createElement)(
         "div",
         { key: `${entry.time}-${index}`, className: "bt-set-row bt-fb-entry", title: entry.text },
         (0, import_react44.createElement)("span", { className: "bt-fb-dot", "data-level": entry.level, "aria-hidden": true }),
@@ -33762,7 +33762,7 @@ function FeedbackPage({ actions, run: run2, Section: Section2, Row: Row4 }) {
           "div",
           { className: "bt-set-copy" },
           (0, import_react44.createElement)("span", { className: "bt-fb-text" }, entrySummary(entry)),
-          (0, import_react44.createElement)("span", { className: "bt-set-hint" }, [whenText(entry.time), entry.bot, entry.where, t(SOURCES[entry.source] ?? "马克")].filter(Boolean).join(" · "))
+          (0, import_react44.createElement)("span", { className: "bt-set-hint" }, [whenText(entry.time), entry.bot, entry.where, t(SOURCES[entry.source] ?? "全能")].filter(Boolean).join(" · "))
         ),
         entry.code ? (0, import_react44.createElement)("span", { className: "bt-tag bt-fb-code" }, entry.status ? `${entry.code} ${entry.status}` : entry.code) : null
       )),
@@ -33831,11 +33831,11 @@ var FEEDBACK_CSS = `
 var import_react45 = require("react");
 var CHEER_MS = 1800;
 function botHint(update) {
-  if (update.phase === "installing") return t("Updating 马克…");
-  if (update.phase === "installed") return t("Restart DSH to start using 马克 {version}.", { version: update.installed ?? update.latest });
-  if (update.phase === "updated") return t("马克 {version} is installed.", { version: update.installed ?? update.latest });
+  if (update.phase === "installing") return t("Updating 全能…");
+  if (update.phase === "installed") return t("Restart DSH to start using 全能 {version}.", { version: update.installed ?? update.latest });
+  if (update.phase === "updated") return t("全能 {version} is installed.", { version: update.installed ?? update.latest });
   if (update.phase === "failed") return t("The update did not finish: {reason}", { reason: hostText(update.error ?? "") });
-  if (update.available) return t("马克 {version} is available", { version: update.latest });
+  if (update.available) return t("全能 {version} is available", { version: update.latest });
   if (update.source === "app") return t("Updates come with the desktop app.");
   if (update.enabled === false) return t("Update checks are off.");
   if (update.source === "path") return t("Installed from a local folder; update it there.");
@@ -33868,7 +33868,7 @@ function dshHint(dsh, shown) {
   if (dsh.phase === "installing") return t("Updating DSH…");
   if (dsh.phase === "installed") return t("Restart DSH to start using DSH {version}.", { version: dsh.installed ?? dsh.verified });
   if (dsh.phase === "failed") return t("The update did not finish: {reason}", { reason: hostText(dsh.error ?? "") });
-  if (dsh.available === false && dsh.blockedBy) return t("Update 马克 {version} first.", { version: dsh.blockedBy });
+  if (dsh.available === false && dsh.blockedBy) return t("Update 全能 {version} first.", { version: dsh.blockedBy });
   if (shown) return t("DSH {version} is available", { version: dsh.verified });
   return t("Version {version}", { version: dsh.current });
 }
@@ -33918,7 +33918,7 @@ function AboutPage({ useUpdate, actions, run: run2, Section: Section2, Row: Row4
       (0, import_react45.createElement)(
         "div",
         { className: "bt-about-copy" },
-        (0, import_react45.createElement)("span", { className: "bt-about-name" }, t("马克")),
+        (0, import_react45.createElement)("span", { className: "bt-about-name" }, t("全能")),
         update.current ? (0, import_react45.createElement)("span", { className: "bt-about-version" }, t("Version {version}", { version: update.current })) : null
       )
     ),
@@ -33926,7 +33926,7 @@ function AboutPage({ useUpdate, actions, run: run2, Section: Section2, Row: Row4
     (0, import_react45.createElement)(
       Section2,
       { key: "updates", title: t("Updates") },
-      (0, import_react45.createElement)(Row4, { label: t("马克"), hint: ownRow?.hint ?? botHint(update) }, botControl, update.available && update.notesUrl ? (0, import_react45.createElement)("a", linkProps(update.notesUrl), t("What's new")) : null),
+      (0, import_react45.createElement)(Row4, { label: t("全能"), hint: ownRow?.hint ?? botHint(update) }, botControl, update.available && update.notesUrl ? (0, import_react45.createElement)("a", linkProps(update.notesUrl), t("What's new")) : null),
       dsh?.current ? (0, import_react45.createElement)(Row4, { label: "DeepSeek Harness", hint: dshHint(dsh, dshShown) }, dshControl) : null
     ),
     (0, import_react45.createElement)(
@@ -34012,7 +34012,7 @@ function ProvidersPage({ actions, run: run2, Section: Section2, advanced = null 
 function keyState(key) {
   if (key === null) return null;
   if (!key.configured) return ["missing", t("Needs an API key")];
-  return key.writable ? ["set", t("Key set")] : ["outside", t("Key set outside 马克 Bot")];
+  return key.writable ? ["set", t("Key set")] : ["outside", t("Key set outside 全能 Bot")];
 }
 function ProviderRow({ provider, apply: apply2, actions, open, onToggle }) {
   const [confirm, setConfirm] = (0, import_react46.useState)(false);
@@ -34040,7 +34040,7 @@ function ProviderRow({ provider, apply: apply2, actions, open, onToggle }) {
       "div",
       { className: "bt-secret-edit" },
       provider.key?.writable ? (0, import_react46.createElement)(KeyEditor, { provider, apply: apply2, actions }) : null,
-      provider.key && !provider.key.writable ? (0, import_react46.createElement)("div", { className: "bt-set-hint" }, t("This key comes from outside 马克 Bot, such as an environment variable, and cannot be changed here.")) : null,
+      provider.key && !provider.key.writable ? (0, import_react46.createElement)("div", { className: "bt-set-hint" }, t("This key comes from outside 全能 Bot, such as an environment variable, and cannot be changed here.")) : null,
       provider.models.length > 0 ? (0, import_react46.createElement)(
         "div",
         { className: "bt-secret-edit-block" },
@@ -34599,7 +34599,7 @@ function stepsForTour(mode, { hasProviders = true } = {}) {
       hasProviders ? { page: "models", target: "tour-provider-list", title: "Models", cue: 'Click a provider to enter your API key, or click "Add a provider".', also: ["tour-provider-add"] } : { page: "models", target: "tour-provider-add", title: "Models", cue: 'Click "Add a provider" to connect your own endpoint.' },
       { page: "bots", target: "tour-new-bot", title: "Team", cue: 'Click "New Bot" to add a member, or click any Bot row to edit it.', also: ["tour-bot-list"] },
       { page: "phone", target: "tour-phone-pair", targets: ["tour-phone-show", "tour-phone-power"], title: "Connect", cue: "Turn phone access on, then click Show to get a one-time QR code and scan it on your phone.", also: ["tour-phone-power"] },
-      { page: "general", target: "tour-theme", title: "Appearance", cue: "Pick a theme, accent color, and layout here. Replay this guide anytime in About 马克.", also: ["tour-accent", "tour-layout"] }
+      { page: "general", target: "tour-theme", title: "Appearance", cue: "Pick a theme, accent color, and layout here. Replay this guide anytime in About 全能.", also: ["tour-accent", "tour-layout"] }
     ];
   }
   return SECTION_TOURS[mode] ?? [];
@@ -35025,7 +35025,7 @@ function SettingsTour({ tour, currentPage, dialogRef, hasProviders, onNavigate, 
 var import_react49 = require("react");
 var import_dsh_client_ui_primitives2 = require("@deepseek-ai/dsh-client-ui-primitives");
 var capitalize2 = (word) => word[0].toUpperCase() + word.slice(1);
-var SETTINGS_PAGES = [["general", "General"], ["models", "Models"], ["local-agents", "Local agents"], ["bots", "Bots"], ["groups", "Group chats"], ["connectors", "Connectors"], ["im", "IM"], ["phone", "Phone"], ["capabilities", "Capabilities"], ["browser", "Browser"], ["computer", "Computer use"], ["schedules", "Scheduled tasks"], ["usage", "Usage"], ["secrets", "Secrets"], ["feedback", "Feedback"], ["about", "About 马克 Bot"]];
+var SETTINGS_PAGES = [["general", "General"], ["models", "Models"], ["local-agents", "Local agents"], ["bots", "Bots"], ["groups", "Group chats"], ["connectors", "Connectors"], ["im", "IM"], ["phone", "Phone"], ["capabilities", "Capabilities"], ["browser", "Browser"], ["computer", "Computer use"], ["schedules", "Scheduled tasks"], ["usage", "Usage"], ["secrets", "Secrets"], ["feedback", "Feedback"], ["about", "About 全能 Bot"]];
 var LAST_PAGES = /* @__PURE__ */ new Set(["feedback", "about"]);
 var MERGED_SECTIONS = /* @__PURE__ */ new Set(["general", "models"]);
 var LOOK_ITEMS = ["appearance", "font-size"];
@@ -36119,7 +36119,7 @@ function installSettingsShell(ctx, { face, actions, ui: ui2, held }) {
   const disposers = [
     () => update.dispose(),
     // A profile that turned DSH's shell back on keeps it: the seat's child slots are then
-    // declared already, and Mark Bot's dialog stays on its own pages.
+    // declared already, and 全能 Bot's dialog stays on its own pages.
     slots.inject("sidebar.settings", () => {
       try {
         const off = slots.register({ name: "sidebar.settings", inject: shellFace, children: SETTINGS_CHILDREN }, SettingsShell);
@@ -36129,7 +36129,7 @@ function installSettingsShell(ctx, { face, actions, ui: ui2, held }) {
           off();
         };
       } catch (error) {
-        console.warn("[mark-bot] DSH settings shell is on; Mark Bot settings show its own pages only", error);
+        console.warn("[mark-bot] DSH settings shell is on; 全能 Bot settings show its own pages only", error);
         return () => {
         };
       }
@@ -36861,7 +36861,7 @@ var SIDE_TOKEN = "/side ";
 var GROUP_REFUSAL = "Side chat is only available in a Bot's private chat.";
 var ATTACHMENT_REFUSAL = "/side does not take attachments.";
 var EMPTY_REFUSAL = "Write a question after /side.";
-var LOADING_REFUSAL = "马克 Bot is still loading this chat.";
+var LOADING_REFUSAL = "全能 Bot is still loading this chat.";
 function sideSurface(roster, sessionId) {
   if (!roster?.ready) return "unknown";
   if (roster.roomsById?.[sessionId]) return "group";
