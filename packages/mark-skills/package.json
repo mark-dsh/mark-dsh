@@ -1,0 +1,33 @@
+{
+  "name": "@mark/skills",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "马克技能包：可复用的工作方法技能，装完点「立即启用」，技能出现在技能列表。",
+  "license": "Apache-2.0",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://todo-git-host.example.com:8443/plugins-git.git",
+    "directory": "packages/mark-skills"
+  }
+}

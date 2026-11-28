@@ -1,0 +1,14 @@
+# 发布产物与中间物
+node_modules/
+dist/*
+!dist/index.json
+*.log
+
+# 上游基线源码：不发布。它是 Apache-2.0 的第三方代码，
+# 发布仓库只放我们自己的产物，避免把别人的仓库内容重新分发一遍。
+baseline/
+
+# 本地环境
+.env
+.env.*
+.DS_Store

@@ -1,0 +1,13 @@
+鱼鱼技能包（@yuyu/skills-pack）
+Copyright 2026 鱼鱼体系
+
+本包的 39 份 SKILL.md 由鱼鱼体系成员撰写与维护，按 Apache-2.0 分发；
+包内不含第三方代码、素材或数据。
+
+技能的正文是工作方法，不含凭据、账号、内网地址与个人数据；
+上架前逐份做过脱敏扫描（八类词面：网络、域名、路径、凭据、身份、代号、模型名、定价口径）。
+
+
+---
+
+Modified by Mark (2026): renamed the package, replaced branding strings, changed the default data directory, and added an engines.dsh constraint. Based on the original DS-Bot project, licensed under the Apache License 2.0 (see LICENSE and the attribution above).

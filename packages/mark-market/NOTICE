@@ -1,0 +1,14 @@
+鱼鱼插件市场 0.2.2 —— 客户端入口 bundle
+
+本包不含市场实现代码，只提供一份 cordis.patch.yml，把 DSH 原生 plugin-market 行挂起来，并把索引源预置成鱼鱼自己的源。
+上游代码版权见依赖包各自的 LICENSE/NOTICE：
+  @deepseek-ai/dsh-plugin-market
+  @deepseek-ai/dsh-client-ui-plugin-market
+
+预置索引源：https://fan-geo.com:8443/plugins/index.json
+该源由鱼鱼自建并自负可用性（不是 DSH 官方源，也不是第三方公共源）。0.2.1 预置的是不带端口的地址，站点 443 关闭后学员读不到索引源；0.2.2 改为带端口形式。自查方法见 README。
+
+
+---
+
+Modified by Mark (2026): renamed the package, replaced branding strings, changed the default data directory, and added an engines.dsh constraint. Based on the original DS-Bot project, licensed under the Apache License 2.0 (see LICENSE and the attribution above).
