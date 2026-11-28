@@ -2,7 +2,7 @@
 // 界面源码按模块边界拆分；顺序见 _order.json，改完跑 npm run build 重建 client.js。
 // 本套件基于上游 马克 Bot 工程改写，原始归属与修改声明见 NOTICE（Apache-2.0）。
 window.__ModuleLoader__.load({
-  id: 'mark-bot',
+  id: '@mark/bot',
   factory: (require) => {
 const module = { exports: {} }
 var __create = Object.create;
