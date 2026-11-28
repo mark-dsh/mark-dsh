@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "title": "马克集市（国内加速）",
+  "description": "马克 Bot 团队、技能包与插件的自有点分发源。",
+  "plugins": [
+    {
+      "name": "@mark/bot",
+      "title": "马克 Bot",
+      "description": "马克 Bot：长在 DeepSeek Harness 上的 Bot 团队，主 Bot、Bot 互发消息、群聊派活，支持飞书/企微/钉钉/QQ/Discord/Slack/Telegram 与微信客服。",
+      "author": "马克",
+      "homepage": "https://github.com/mark-dsh/mark-dsh",
+      "repository": {
+        "url": "https://github.com/mark-dsh/mark-dsh",
+        "directory": "packages/mark-bot"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795858758,
+          "source": {
+            "type": "git",
+            "url": "https://gh-proxy.com/github.com/mark-dsh/mark-dsh.git",
+            "commit": "9646fd09afa8136bbc57fe0a679457c8b2d369ba",
+            "path": "packages/mark-bot"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@mark/market",
+      "title": "马克集市",
+      "description": "马克集市：自有的 DSH 插件市场入口，预置马克索引源，装完可在侧栏逛集市、一键装插件。",
+      "author": "马克",
+      "homepage": "https://github.com/mark-dsh/mark-dsh",
+      "repository": {
+        "url": "https://github.com/mark-dsh/mark-dsh",
+        "directory": "packages/mark-market"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795858758,
+          "source": {
+            "type": "git",
+            "url": "https://gh-proxy.com/github.com/mark-dsh/mark-dsh.git",
+            "commit": "9646fd09afa8136bbc57fe0a679457c8b2d369ba",
+            "path": "packages/mark-market"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@mark/skills",
+      "title": "马克技能包",
+      "description": "马克技能包：可复用的工作方法技能，装完点「立即启用」，技能出现在技能列表。",
+      "author": "马克",
+      "homepage": "https://github.com/mark-dsh/mark-dsh",
+      "repository": {
+        "url": "https://github.com/mark-dsh/mark-dsh",
+        "directory": "packages/mark-skills"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795858758,
+          "source": {
+            "type": "git",
+            "url": "https://gh-proxy.com/github.com/mark-dsh/mark-dsh.git",
+            "commit": "9646fd09afa8136bbc57fe0a679457c8b2d369ba",
+            "path": "packages/mark-skills"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+          }
+        }
+      ]
+    }
+  ],
+  "mirroredFrom": "https://mark-dsh.github.io/mark-dsh/dist/index.json",
+  "mirrorPrefix": "https://gh-proxy.com/"
+}
