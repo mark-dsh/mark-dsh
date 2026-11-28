@@ -81,7 +81,7 @@ export function createRuntime(ctx, config = {}) {
     // Bot Session's own scope, never globally (see shareBotTools).
     teamTools: [],
     defaults: {
-      mainName: config.mainName ?? '马克',
+      mainName: config.mainName ?? '全能 Bot',
       mainRole: config.mainRole ?? '总协调主管',
     },
   }

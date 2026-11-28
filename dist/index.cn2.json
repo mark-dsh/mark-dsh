@@ -15,12 +15,12 @@
       },
       "versions": [
         {
-          "version": "0.1.2",
-          "publishTimestamp": 1795870250,
+          "version": "0.1.3",
+          "publishTimestamp": 1795876900,
           "source": {
             "type": "git",
             "url": "https://gh-proxy.com/github.com/mark-dsh/mark-dsh.git",
-            "commit": "d5163a08fa5243f5e50eaece3c287c112857aee4",
+            "commit": "7b84813bde69f74bc9cdd1121387dc3432eff329",
             "path": "packages/mark-bot"
           },
           "engines": {
@@ -41,12 +41,12 @@
       },
       "versions": [
         {
-          "version": "0.1.2",
-          "publishTimestamp": 1795870250,
+          "version": "0.1.3",
+          "publishTimestamp": 1795876900,
           "source": {
             "type": "git",
             "url": "https://gh-proxy.com/github.com/mark-dsh/mark-dsh.git",
-            "commit": "d5163a08fa5243f5e50eaece3c287c112857aee4",
+            "commit": "7b84813bde69f74bc9cdd1121387dc3432eff329",
             "path": "packages/mark-market"
           },
           "engines": {
@@ -67,12 +67,12 @@
       },
       "versions": [
         {
-          "version": "0.1.2",
-          "publishTimestamp": 1795870250,
+          "version": "0.1.3",
+          "publishTimestamp": 1795876900,
           "source": {
             "type": "git",
             "url": "https://gh-proxy.com/github.com/mark-dsh/mark-dsh.git",
-            "commit": "d5163a08fa5243f5e50eaece3c287c112857aee4",
+            "commit": "7b84813bde69f74bc9cdd1121387dc3432eff329",
             "path": "packages/mark-skills"
           },
           "engines": {
