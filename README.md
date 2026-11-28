@@ -16,12 +16,14 @@
 | 索引格式 | **官方校验器通过** | 用 DSH 的 `parseMarketIndex()` 实跑，`verify.mjs` 第 6 项 |
 | 品牌串残留 | 零（NOTICE 除外） | `verify.mjs` 第 5 项 |
 | 入口文件完整性 | 三包齐全 | `verify.mjs` 第 9 项 |
-| 本地仓库 | 已初始化并提交 | 204 个文件，`baseline/` 已排除 |
-| 发布流水线 | 完成，待凭据 | `scripts/publish.mjs`，九步全自动 |
-| 索引发布 | **卡在缺 GitHub 账号/token** | 只有 `index.pending.json` |
-| 真机安装 | **没做过** | 按你的要求，本机不装 |
+| 本地仓库 | 已提交 | 204 个文件，`baseline/` 已排除 |
+| 发布流水线 | 完成 | `scripts/publish.mjs`，九步全自动 |
+| **索引发布** | **已上线** | `https://mark-dsh.github.io/mark-dsh/dist/index.json` |
+| **仓库** | **已公开** | `https://github.com/mark-dsh/mark-dsh` |
+| **安装路径实测** | **通过** | 独立 clone → checkout 索引指定 commit → 三包 `package.json` 齐全 |
+| 真机装进 DSH | **没做过** | 按你的要求，本机不装 |
 
-15 项验收：**FAIL=0**（用模拟账号跑过一遍，索引与安装串均正确）。
+15 项验收：**FAIL=0**。线上索引用 DSH 官方 `parseMarketIndex()` 反解通过，三条安装串拼装正确。
 
 ---
 
@@ -92,9 +94,9 @@ Apache-2.0 的硬性义务：保留归属声明。所以 `NOTICE` 里那 28 处�
 
 ## 三件我没做、需要你定的事
 
-**① GitHub 账号和 token。** 这一步只能你来：账号要你自己的邮箱收验证码，token 也只能你生成。
-拿到 token 后 `node scripts/publish.mjs` 一条命令跑完九步。
-没有它，索引一直是 pending —— 这是现在唯一挡在「能装」前面的东西。
+**① GitHub 账号、仓库与索引 —— 已完成。** `mark-dsh` 账号已建，仓库已公开，
+索引已上线，token 存在本地 `.env.local`（被 `.gitignore` 挡住，不入库）。
+以后要重发：`node scripts/publish.mjs`（网络直连被 TLS 中断时加 `GIT_PROXY=http://127.0.0.1:7892`）。
 
 **② 图标。** 现在沿用原包的图标资源。要换，替换 `packages/mark-market/` 下的资源文件。
 
@@ -108,7 +110,35 @@ Apache-2.0 的硬性义务：保留归属声明。所以 `NOTICE` 里那 28 处�
 
 ---
 
-## 一个提醒
+## 用户怎么装（新电脑，三步）
+
+**1. 在 DSH 里加插件源**
+
+```
+https://mark-dsh.github.io/mark-dsh/dist/index.json
+```
+
+**2. 侧栏进「马克集市」，装这三个**
+
+| 包 | 装完是什么 |
+|---|---|
+| `@mark/bot` | 马克 Bot 本体：Bot 团队、互发消息、群聊派活 |
+| `@mark/market` | 马克集市入口：预置自家索引，一键装插件 |
+| `@mark/skills` | 马克技能包：39 张工程方法卡 |
+
+**3. 判据**：侧栏出现「马克 Bot」，能新建一个 bot 并回一句话。
+
+**安装串长这样**（DSH 自动生成，不用手填）：
+
+```
+git+https://github.com/mark-dsh/mark-dsh.git#8c056390…&path:/packages/mark-bot
+```
+
+**如果 clone 卡住**：国内直连 GitHub 拉 5MB 仓库可能超时。两个办法——
+本机设代理让 git 走（`git config --global http.proxy http://127.0.0.1:7892`），
+或者把仓库镜像到 Gitee 后改索引里的 `source.url`。
+
+---
 
 换皮省掉的是「从零写一个能跑的 DSH 插件」，省不掉「从渠道变成市场」。
 订单、支付、分账、授权这四件事，这个工程里**一件都没有**。

@@ -6,6 +6,20 @@
 
 ---
 
+## ⚠ 当前状态：0–4 节已全部完成，直接从第 5 节开始
+
+| 项 | 值 |
+|---|---|
+| GitHub 账号 | `mark-dsh` |
+| 仓库 | `https://github.com/mark-dsh/mark-dsh`（公开） |
+| **索引地址** | **`https://mark-dsh.github.io/mark-dsh/dist/index.json`** |
+| 索引 commit | `8c056390f94c7a615c5a74f06a59e1c3dc3ca654` |
+| token | 已在本地 `.env.local`（被 `.gitignore` 挡住，不入库） |
+
+第 0–4 节保留下来，是给**以后重发/换机器发布**用的。装载机上不需要做，直接从第 5 节开始。
+
+---
+
 ## 0. 前置检查
 
 ```powershell
@@ -113,6 +127,16 @@ node scripts\publish.mjs
 
 **判据**：最后打印「发布完成」，并且第 9 步显示 `✓ 通过`，同时列出三条 `git+https://...&path:/packages/...` 安装串。
 
+**推送被 TLS 中断时**（报 `schannel: server closed abruptly (missing close_notify)` 或 `CONNECT tunnel failed, response 502`）：
+
+```powershell
+$env:GIT_PROXY = "http://127.0.0.1:7892"
+node scripts\publish.mjs
+```
+
+代理是可选的网络补丁，只在这一条命令里生效，不写进任何 git 配置。换网络不用改文件。
+本机实测：直连推 GitHub 必断，走本地代理一次通过。
+
 首次跑大概率卡在第 8 步（Pages 还没构建完）。等一分钟重跑：
 
 ```powershell
@@ -124,7 +148,12 @@ node scripts\publish.mjs --no-wait
 ## 5. 在 DSH 里装
 
 1. 打开 DSH → 侧栏「插件」→ 右上角「添加插件市场索引地址」
-2. 填 `config.json` 推导出的索引地址
+2. 填这一行（可以先去浏览器打开确认能返回 JSON）：
+
+```
+https://mark-dsh.github.io/mark-dsh/dist/index.json
+```
+
 3. 列表里找「马克集市」→ 安装
 4. **完全退出 DSH 再打开**（不是最小化，任务栏右键退出）
 5. 在「马克集市」里找「马克 Bot」→ 安装
