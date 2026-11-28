@@ -108,44 +108,35 @@ https://mark-dsh.github.io/mark-dsh/dist/index.json
 
 **索引地址打不开，或者装的时候一直连不上**
 
-DSH 装插件要从 GitHub 取代码，国内网络经常连不上。先分清卡在哪一步，两种情况的解法不一样。
-
-**第一种：连索引都打不开（浏览器打开那行地址，一片空白或转圈）**
-
-换一个索引地址，在这两个里试，哪个浏览器能打开一段 JSON 就用哪个：
-
-```
-https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.json
-https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn.json
-```
-
-**第二种：索引能打开，但装到一半卡住、超时、报 `Connection was reset`**
-
-说明索引读到了，但从 GitHub 下载代码失败。这时候要用**加速版索引**，它和上面那个只差一个地方：代码不从 GitHub 直接拿，走国内加速站。装出来是同一个版本、同一份代码，功能没有任何区别。
+DSH 装插件要从 GitHub 取代码，国内网络经常连不上。不管卡在哪一步，最省事的做法是**换加速版索引**：
 
 ```
 https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn.json
 ```
 
-还是不通就换第二个加速站，跑的是同一套东西：
+它和默认那个地址只差一个地方：代码不从 GitHub 直接拿，走国内加速站。装出来是同一个版本、同一份代码，功能没有任何区别。
+
+这个地址不通就换第二个加速站，跑的是同一套东西：
 
 ```
 https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn2.json
 ```
 
-**判断有没有生效**：把地址粘进浏览器，能看到一段以 `{` 开头的文字就说明这个地址通。看不到就换下一个。
+如果 `cdn.jsdelivr.net` 这个域名本身打不开，把域名换成 `fastly.jsdelivr.net`，后面一个字符都不用改，是同一份文件的另一个入口。
 
-如果 `cdn.jsdelivr.net` 这个域名本身打不开，把域名换成 `fastly.jsdelivr.net`，后面的路径一个字都不用改，它是同一份文件的另一个入口。
+**怎么判断生效**：把地址粘进浏览器，能看到一段以 `{` 开头的文字就说明这个地址通；看不到就换下一个。
 
-**四个地址都不通**
+**都用过还是不通**
 
-说明这台机器连 jsDelivr 和加速站都过不去，多半是公司内网或校园网的防火墙。这种环境不建议硬装，先找一个能上网的网络装完，再回来用（装好的东西是本地文件，之后断网也能跑）。
+说明这台机器连加速站也过不去，多半是公司内网或校园网的防火墙。这种环境不建议硬装——先换一个能上网的地方装完，再回来用（装好的东西在本地，之后断网照样跑）。
+
+实在要用这台机器装，只剩最后一个办法：改 git 的取法。它会改你的全局 git 配置，装完记得撤。
 
 ```bash
 git config --global url."https://ghfast.top/github.com/".insteadOf "https://github.com/"
 ```
 
-装完可撤销：
+装完撤销：
 
 ```bash
 git config --global --unset url."https://ghfast.top/github.com/".insteadOf
