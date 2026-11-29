@@ -84,7 +84,7 @@
     {
       "name": "dsh-context",
       "title": "上下文管理",
-      "description": "把长会话的上下文自动压缩整理，聊得再久也不会忘了前面说过的事。侧栏可查看当前占用。",
+      "description": "把每次对话的上下文占用摊开给你看：系统提示、工具定义、你说的话、回复各占多少，压缩发生在哪一步。也能常驻右侧栏。",
       "author": "bowenliang123",
       "homepage": "https://github.com/bowenliang123/dsh-context",
       "versions": [
@@ -104,7 +104,7 @@
     {
       "name": "dsh-windows-mcp",
       "title": "Windows 桌面控制",
-      "description": "让 Bot 直接操作这台电脑：点按钮、填表、开关窗口、截图。第一次用会要求你授权，可随时收回。",
+      "description": "让 Bot 直接操作这台电脑：截图、点击、输入、开关窗口、读写剪贴板。前置要先装 uv（Python 工具链），装完在「设置 → 桌面」里点安装；第一次会下载 Python 依赖，网慢要等。",
       "author": "helloHub1212",
       "homepage": "https://github.com/helloHub1212/dsh-windows-mcp",
       "versions": [
@@ -155,7 +155,7 @@
     {
       "name": "dsh-pet-plus",
       "title": "小肥鱼桌宠",
-      "description": "桌面养一只小肥鱼：定时提醒、审批气泡直选、拍一拍音效、多屏跟随。首次运行要下载一个较大的运行组件，等几分钟是正常的。",
+      "description": "住在界面里的一只桌面宠物：一百多段透明动画，可多开、能单独上桌面；任务到点弹提醒，审批和提问直接在宠物身上点允许或拒绝。不要和 dsh-pet 同时装。",
       "author": "cloudatlasx",
       "homepage": "https://github.com/cloudatlasx/dsh-pet-plus",
       "versions": [
