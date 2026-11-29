@@ -1,6 +1,6 @@
 {
   "name": "@mark/bot",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "全能 Bot：长在 DeepSeek Harness 上的 Bot 团队，主 Bot、Bot 互发消息、群聊派活，支持飞书/企微/钉钉/QQ/Discord/Slack/Telegram 与微信客服。",
   "keywords": [
     "dsh-plugin",
@@ -50,14 +50,15 @@
   ],
   "scripts": {
     "build": "node scripts/build-client.mjs",
-    "test": "node --test test/smoke.test.js"
+    "test": "node --test test/smoke.test.js test/seed-docs.test.js"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "*",
     "@deepseek-ai/dsh-llm": "*",
     "@deepseek-ai/dsh-scope": "*",
     "@deepseek-ai/dsh-tools": "*",
-    "@deepseek-ai/dsh-web": "*"
+    "@deepseek-ai/dsh-web": "*",
+    "playwright": "*"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/cordis": {
@@ -73,6 +74,9 @@
       "optional": true
     },
     "@deepseek-ai/dsh-web": {
+      "optional": true
+    },
+    "playwright": {
       "optional": true
     }
   },

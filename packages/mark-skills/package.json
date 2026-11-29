@@ -1,6 +1,6 @@
 {
   "name": "@mark/skills",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": false,
   "type": "module",
   "description": "全能技能包：可复用的工作方法技能，装完点「立即启用」，技能出现在技能列表。",
