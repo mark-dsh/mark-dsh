@@ -56,8 +56,13 @@ var backdropClip = (spot, holes2 = []) => {
     `${box.left}px ${box.top}px`
   ].join(", ");
   const parts = ["0 0", "100% 0", "100% 100%", "0 100%", "0 0"];
+  const drawn = /* @__PURE__ */ new Set();
   for (const box of [spot, ...holes2]) {
-    if (box && Number.isFinite(box.left) && Number.isFinite(box.top) && Number.isFinite(box.width) && Number.isFinite(box.height)) parts.push(ring(box));
+    if (!box || !Number.isFinite(box.left) || !Number.isFinite(box.top) || !Number.isFinite(box.width) || !Number.isFinite(box.height)) continue;
+    const key = `${box.left},${box.top},${box.width},${box.height}`;
+    if (drawn.has(key)) continue;
+    drawn.add(key);
+    parts.push(ring(box));
   }
   return `polygon(evenodd, ${parts.join(", ")})`;
 };

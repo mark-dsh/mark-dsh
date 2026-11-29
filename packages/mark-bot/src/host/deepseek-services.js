@@ -180,7 +180,11 @@ export function install(rt) {
       if (candidate.provider === PROVIDER) continue
       const otherProfile = profileOf(candidate)
       const configured = otherProfile !== undefined
-      const inherited = configured ? inheritedRefs(candidate).find(name => sameCredential(name, ref)) : undefined
+      // DSH only falls back to native auth when the profile does not name a credential, so
+      // an explicit apiKeyEnv settles it: reading nativeAuth.env alongside one refused a
+      // gateway that had configured its own key — a false refusal invented by this check.
+      const explicitRef = typeof otherProfile?.apiKeyEnv === 'string' && otherProfile.apiKeyEnv !== ''
+      const inherited = configured && !explicitRef ? inheritedRefs(candidate).find(name => sameCredential(name, ref)) : undefined
       if (!sameCredential(otherProfile?.apiKeyEnv, ref) && inherited === undefined) continue
       // The key about to be spent is that provider's too. It may only go out when that
       // provider's endpoint is provably api.deepseek.com: an adapter that names the key

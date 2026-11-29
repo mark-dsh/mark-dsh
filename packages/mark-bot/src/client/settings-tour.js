@@ -71,7 +71,11 @@ var SECTION_TOURS = {
     {
       target: "tour-phone-pair",
       // Off, the next thing to press is the switch; on with the relay online, it is Show.
-      targets: ["tour-phone-show", "tour-phone-power"],
+      // Order matters: once Show has been pressed the button is gone and the QR area takes
+      // over — if that area is not in the list at all, the guide falls back to the switch
+      // and leaves the live QR (Cancel included) inert. Present it first, then Show, then
+      // the switch, which is the order a reader actually presses them in.
+      targets: ["tour-phone-pair", "tour-phone-show", "tour-phone-power"],
       also: ["tour-phone-power"],
       title: "Pair a phone",
       cue: "Turn phone access on, then click Show to get a one-time QR code and scan it on your phone."
@@ -99,7 +103,9 @@ function stepsForTour(mode, { hasProviders = true } = {}) {
     return [
       hasProviders ? { page: "models", target: "tour-provider-list", title: "Models", cue: 'Click a provider to enter your API key, or click "Add a provider".', also: ["tour-provider-add"] } : { page: "models", target: "tour-provider-add", title: "Models", cue: 'Click "Add a provider" to connect your own endpoint.' },
       { page: "bots", target: "tour-new-bot", title: "Team", cue: 'Click "New Bot" to add a member, or click any Bot row to edit it.', also: ["tour-bot-list"] },
-      { page: "phone", target: "tour-phone-pair", targets: ["tour-phone-show", "tour-phone-power"], title: "Connect", cue: "Turn phone access on, then click Show to get a one-time QR code and scan it on your phone.", also: ["tour-phone-power"] },
+      // Same order as the section guide: the QR area first when it is up, then Show, then
+      // the switch — otherwise pressing Show leaves the live QR (and Cancel) unreachable.
+      { page: "phone", target: "tour-phone-pair", targets: ["tour-phone-pair", "tour-phone-show", "tour-phone-power"], title: "Connect", cue: "Turn phone access on, then click Show to get a one-time QR code and scan it on your phone.", also: ["tour-phone-power"] },
       { page: "general", target: "tour-theme", title: "Appearance", cue: "Pick a theme, accent color, and layout here. Replay this guide anytime in About 全能.", also: ["tour-accent", "tour-layout"] }
     ];
   }
@@ -400,7 +406,7 @@ function SettingsTour({ tour, currentPage, dialogRef, hasProviders, onNavigate, 
       }
       const measured = measureSpotlight(dialogEl, shown.target);
       setSpot((prev2) => sameSpot(prev2, measured) ? prev2 : measured);
-      const extras = stepControls(shown).slice(1).map((name) => measureSpotlight(dialogEl, name)).filter(Boolean);
+      const extras = [...new Set(stepControls(shown))].filter((name) => name !== shown.target).map((name) => measureSpotlight(dialogEl, name)).filter(Boolean);
       const holeKey = JSON.stringify(extras);
       if (holesRef.current !== holeKey) {
         holesRef.current = holeKey;
