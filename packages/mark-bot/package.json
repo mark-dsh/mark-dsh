@@ -1,6 +1,6 @@
 {
   "name": "@mark/bot",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "全能 Bot：长在 DeepSeek Harness 上的 Bot 团队，主 Bot、Bot 互发消息、群聊派活，支持飞书/企微/钉钉/QQ/Discord/Slack/Telegram 与微信客服。",
   "keywords": [
     "dsh-plugin",

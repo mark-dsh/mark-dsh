@@ -1,6 +1,6 @@
 {
   "name": "@mark/market",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "全能集市：自有的 DSH 插件市场入口，预置全能索引源，装完可在侧栏逛集市、一键装插件。",
   "license": "Apache-2.0",
   "private": false,
