@@ -156,6 +156,8 @@ https://cdn.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn.json
 https://fastly.jsdelivr.net/gh/mark-dsh/mark-dsh@main/dist/index.cn2.json
 ```
 
+后两条走 CDN，有缓存：刚发新版的那几个小时里，它可能还返回上一个版本。装完发现版本号比这里说的旧，就用前两条重装一次——前两条是实时取的，没有这个延迟。
+
 **怎么判断生效**：把地址粘进浏览器，能看到一段以 `{` 开头的文字就说明这个地址通；看不到就换下一条。
 
 **都用过还是不通**
