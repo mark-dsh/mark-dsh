@@ -80,6 +80,96 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-context",
+      "title": "上下文管理",
+      "description": "把长会话的上下文自动压缩整理，聊得再久也不会忘了前面说过的事。侧栏可查看当前占用。",
+      "author": "bowenliang123",
+      "homepage": "https://github.com/bowenliang123/dsh-context",
+      "versions": [
+        {
+          "version": "0.88.0",
+          "publishTimestamp": 1795830334,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmmirror.com"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-windows-mcp",
+      "title": "Windows 桌面控制",
+      "description": "让 Bot 直接操作这台电脑：点按钮、填表、开关窗口、截图。第一次用会要求你授权，可随时收回。",
+      "author": "helloHub1212",
+      "homepage": "https://github.com/helloHub1212/dsh-windows-mcp",
+      "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795930053,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmmirror.com"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-whale-widget",
+      "title": "余额鲸鱼挂件",
+      "description": "界面上挂一只小鲸鱼，实时显示 DeepSeek 账户余额，用量一眼看得见。",
+      "author": "MeteorNOX",
+      "homepage": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1791721632,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmmirror.com"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-rhine-splash",
+      "title": "莱茵生命主题",
+      "description": "开屏动画 + 界面主题 + 品牌标志一整套。装完界面会换成莱茵生命风格，包括侧栏与会话页的品牌位。",
+      "author": "Respawn-ID",
+      "homepage": "https://github.com/Respawn-ID/dsh-rhine-splash",
+      "versions": [
+        {
+          "version": "0.2.10",
+          "publishTimestamp": 1795269230,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmmirror.com"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-pet-plus",
+      "title": "小肥鱼桌宠",
+      "description": "桌面养一只小肥鱼：定时提醒、审批气泡直选、拍一拍音效、多屏跟随。首次运行要下载一个较大的运行组件，等几分钟是正常的。",
+      "author": "cloudatlasx",
+      "homepage": "https://github.com/cloudatlasx/dsh-pet-plus",
+      "versions": [
+        {
+          "version": "0.16.6",
+          "publishTimestamp": 1794799645,
+          "source": {
+            "type": "git",
+            "url": "https://ghfast.top/github.com/cloudatlasx/dsh-pet-plus.git",
+            "commit": "7aef767fe80b8adfd645fdd2bd7ba64c3e7acfde",
+            "path": "dsh-pet"
+          }
+        }
+      ]
     }
   ],
   "mirroredFrom": "https://mark-dsh.github.io/mark-dsh/dist/index.json",
